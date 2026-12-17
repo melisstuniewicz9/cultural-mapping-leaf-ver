@@ -9139,6 +9139,85 @@
 	}
 }]]>
         </rdf:Description>
+      
+        <rdf:Description rdf:datatype="http://www.w3.org/TR/json-ld/">
+          <![CDATA[{
+	"@context": {
+		"dcterms:created": {
+			"@type": "xsd:dateTime",
+			"@id": "dcterms:created"
+		},
+		"dcterms:issued": {
+			"@type": "xsd:dateTime",
+			"@id": "dcterms:issued"
+		},
+		"oa:motivatedBy": {
+			"@type": "oa:Motivation"
+		},
+		"@language": "en",
+		"rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+		"rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+		"as": "http://www.w3.org/ns/activitystreams#",
+		"cwrc": "http://sparql.cwrc.ca/ontologies/cwrc#",
+		"dc": "http://purl.org/dc/elements/1.1/",
+		"dcterms": "http://purl.org/dc/terms/",
+		"foaf": "http://xmlns.com/foaf/0.1/",
+		"geo": "http://www.geonames.org/ontology#",
+		"oa": "http://www.w3.org/ns/oa#",
+		"schema": "http://schema.org/",
+		"xsd": "http://www.w3.org/2001/XMLSchema#",
+		"fabio": "https://purl.org/spar/fabio#",
+		"bf": "http://www.openlinksw.com/schemas/bif#",
+		"cito": "https://sparontologies.github.io/cito/current/cito.html#",
+		"org": "http://www.w3.org/ns/org#"
+	},
+	"id": "https://raw.githubusercontent.com/melisstuniewicz9/cultural-mapping-leaf-ver/main/chapter_09_toronto_the_good_in_the_fiction_and_life_of_grace_irwin_.xml?place_annotation_20261216224703509",
+	"type": "oa:Annotation",
+	"dcterms:created": "2026-12-17T03:47:03.509Z",
+	"dcterms:modified": "2026-12-17T03:47:03.509Z",
+	"dcterms:creator": {
+		"@id": "https://github.com/melisstuniewicz9",
+		"@type": [
+			"cwrc:NaturalPerson",
+			"schema:Person"
+		],
+		"cwrc:hasName": "Melissa Tuniewicz"
+	},
+	"oa:motivatedBy": "oa:identifying",
+	"oa:hasTarget": {
+		"@id": "https://raw.githubusercontent.com/melisstuniewicz9/cultural-mapping-leaf-ver/main/chapter_09_toronto_the_good_in_the_fiction_and_life_of_grace_irwin_.xml?place_annotation_20261216224703509#Target",
+		"@type": "oa:SpecificResource",
+		"oa:hasSource": {
+			"@id": "https://raw.githubusercontent.com/melisstuniewicz9/cultural-mapping-leaf-ver/main/chapter_09_toronto_the_good_in_the_fiction_and_life_of_grace_irwin_.xml",
+			"@type": "dctypes:Text",
+			"dc:format": "text/xml"
+		},
+		"oa:renderedVia": {
+			"@id": "https://leaf-writer.leaf-vre.org",
+			"@type": "as:Application",
+			"rdfs:label": "LEAF-Writer",
+			"schema:softwareVersion": "4.3.2"
+		},
+		"oa:hasSelector": {
+			"@id": "https://raw.githubusercontent.com/melisstuniewicz9/cultural-mapping-leaf-ver/main/chapter_09_toronto_the_good_in_the_fiction_and_life_of_grace_irwin_.xml?place_annotation_20261216224703509#Selector",
+			"@type": "oa:XPathSelector",
+			"rdf:value": "TEI/text/body/div/p[17]/ref/ref/ref/ref/ref[3]/q[2]/placeName"
+		}
+	},
+	"oa:hasBody": {
+		"@type": "cwrc:RealPlace",
+		"@id": "https://www.geonames.org/6167865/toronto.html",
+		"dc:format": "text/plain"
+	},
+	"as:generator": {
+		"@id": "https://leaf-writer.leaf-vre.org",
+		"@type": "as:Application",
+		"rdfs:label": "LEAF-Writer",
+		"schema:url": "https://leaf-writer.lincsproject.ca/",
+		"schema:softwareVersion": "4.3.2"
+	}
+}]]>
+        </rdf:Description>
       </rdf:RDF></xenoData><encodingDesc>
             <projectDesc>
                 <p/>
@@ -9620,7 +9699,7 @@
                                             <bibl>
                                                 <title level="m">In Little Place</title> 73</bibl>
                                         </note>, was a favourite, lore-filled destination. She charts their hiking routes to the <placeName>Humber River</placeName> with cartographic detail, her precision indicating repetition and immense fondness. From her vantage point in contemporary <q>
-                                            Metropolitan Toronto,</q> Waring recasts <q>a largely motorless Toronto</q> where her mother’s <q>urge for outdoor life</q> and her father’s need to be near the city resulted in memorable and unique family camping experiences: <q>
+                                            Metropolitan <placeName key="Toronto" ref="https://www.geonames.org/6167865/toronto.html">Toronto</placeName>,</q> Waring recasts <q>a largely motorless Toronto</q> where her mother’s <q>urge for outdoor life</q> and her father’s need to be near the city resulted in memorable and unique family camping experiences: <q>
                                             <placeName>Ashbridge’s Bay</placeName>, or <placeName>central <placeName key="Rosedale" ref="https://www.wikidata.org/wiki/Q3066528" ana="webannotation:http://temp.lincsproject.ca/vCCeOfAcy2j">Rosedale</placeName></placeName>, or the top of <placeName>Scarboro Bluffs</placeName> in two outmoded streetcars, purchased as a bargain by my father instead of tents, afforded then more primitive camping life than is now permitted by the effeminacies of existence in <placeName>Muskoka</placeName> or <placeName>Haliburton</placeName>
                                         </q>
                                         <note place="inline">
