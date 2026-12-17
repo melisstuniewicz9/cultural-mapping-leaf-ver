@@ -7700,7 +7700,7 @@
 		"oa:hasSelector": {
 			"@id": "https://raw.githubusercontent.com/melisstuniewicz9/cultural-mapping-leaf-ver/main/chapter_09_toronto_the_good_in_the_fiction_and_life_of_grace_irwin_.xml?place_annotation_20261216204206135#Selector",
 			"@type": "oa:XPathSelector",
-			"rdf:value": "TEI/text/body/div/p[7]/ref/ref/ref/q/placeName"
+			"rdf:value": "TEI/text/body/div/p[7]/ref/ref/q/placeName"
 		}
 	},
 	"oa:hasBody": {
@@ -7779,7 +7779,7 @@
 		"oa:hasSelector": {
 			"@id": "https://raw.githubusercontent.com/melisstuniewicz9/cultural-mapping-leaf-ver/main/chapter_09_toronto_the_good_in_the_fiction_and_life_of_grace_irwin_.xml?place_annotation_20261216204216050#Selector",
 			"@type": "oa:XPathSelector",
-			"rdf:value": "TEI/text/body/div/p[7]/ref/ref/placeName"
+			"rdf:value": "TEI/text/body/div/p[7]/ref/placeName"
 		}
 	},
 	"oa:hasBody": {
@@ -7858,7 +7858,7 @@
 		"oa:hasSelector": {
 			"@id": "https://raw.githubusercontent.com/melisstuniewicz9/cultural-mapping-leaf-ver/main/chapter_09_toronto_the_good_in_the_fiction_and_life_of_grace_irwin_.xml?place_annotation_20261216204225994#Selector",
 			"@type": "oa:XPathSelector",
-			"rdf:value": "TEI/text/body/div/p[7]/ref/ref/ref[2]/placeName"
+			"rdf:value": "TEI/text/body/div/p[7]/ref/ref[2]/placeName"
 		}
 	},
 	"oa:hasBody": {
@@ -8095,7 +8095,7 @@
 		"oa:hasSelector": {
 			"@id": "https://raw.githubusercontent.com/melisstuniewicz9/cultural-mapping-leaf-ver/main/chapter_09_toronto_the_good_in_the_fiction_and_life_of_grace_irwin_.xml?person_annotation_20261216204734717#Selector",
 			"@type": "oa:XPathSelector",
-			"rdf:value": "TEI/text/body/div/p[7]/ref/ref/ref[3]/persName"
+			"rdf:value": "TEI/text/body/div/p[7]/ref/ref[3]/persName"
 		}
 	},
 	"oa:hasBody": {
@@ -8174,7 +8174,7 @@
 		"oa:hasSelector": {
 			"@id": "https://raw.githubusercontent.com/melisstuniewicz9/cultural-mapping-leaf-ver/main/chapter_09_toronto_the_good_in_the_fiction_and_life_of_grace_irwin_.xml?person_annotation_20261216204836238#Selector",
 			"@type": "oa:XPathSelector",
-			"rdf:value": "TEI/text/body/div/p[7]/ref/ref/ref[2]/persName"
+			"rdf:value": "TEI/text/body/div/p[7]/ref/ref[2]/persName"
 		}
 	},
 	"oa:hasBody": {
@@ -8332,12 +8332,91 @@
 		"oa:hasSelector": {
 			"@id": "https://raw.githubusercontent.com/melisstuniewicz9/cultural-mapping-leaf-ver/main/chapter_09_toronto_the_good_in_the_fiction_and_life_of_grace_irwin_.xml?person_annotation_20261216210004623#Selector",
 			"@type": "oa:XPathSelector",
-			"rdf:value": "TEI/text/body/div/p[7]/ref/ref/persName"
+			"rdf:value": "TEI/text/body/div/p[7]/ref/persName"
 		}
 	},
 	"oa:hasBody": {
 		"@type": "cwrc:NaturalPerson",
 		"@id": "http://viaf.org/viaf/110160241",
+		"dc:format": "text/plain"
+	},
+	"as:generator": {
+		"@id": "https://leaf-writer.leaf-vre.org",
+		"@type": "as:Application",
+		"rdfs:label": "LEAF-Writer",
+		"schema:url": "https://leaf-writer.lincsproject.ca/",
+		"schema:softwareVersion": "4.3.2"
+	}
+}]]>
+        </rdf:Description>
+      
+        <rdf:Description rdf:datatype="http://www.w3.org/TR/json-ld/">
+          <![CDATA[{
+	"@context": {
+		"dcterms:created": {
+			"@type": "xsd:dateTime",
+			"@id": "dcterms:created"
+		},
+		"dcterms:issued": {
+			"@type": "xsd:dateTime",
+			"@id": "dcterms:issued"
+		},
+		"oa:motivatedBy": {
+			"@type": "oa:Motivation"
+		},
+		"@language": "en",
+		"rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+		"rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+		"as": "http://www.w3.org/ns/activitystreams#",
+		"cwrc": "http://sparql.cwrc.ca/ontologies/cwrc#",
+		"dc": "http://purl.org/dc/elements/1.1/",
+		"dcterms": "http://purl.org/dc/terms/",
+		"foaf": "http://xmlns.com/foaf/0.1/",
+		"geo": "http://www.geonames.org/ontology#",
+		"oa": "http://www.w3.org/ns/oa#",
+		"schema": "http://schema.org/",
+		"xsd": "http://www.w3.org/2001/XMLSchema#",
+		"fabio": "https://purl.org/spar/fabio#",
+		"bf": "http://www.openlinksw.com/schemas/bif#",
+		"cito": "https://sparontologies.github.io/cito/current/cito.html#",
+		"org": "http://www.w3.org/ns/org#"
+	},
+	"id": "https://raw.githubusercontent.com/melisstuniewicz9/cultural-mapping-leaf-ver/main/chapter_09_toronto_the_good_in_the_fiction_and_life_of_grace_irwin_.xml?person_annotation_20261216210116731",
+	"type": "oa:Annotation",
+	"dcterms:created": "2026-12-17T02:01:16.731Z",
+	"dcterms:modified": "2026-12-17T02:01:16.731Z",
+	"dcterms:creator": {
+		"@id": "https://github.com/melisstuniewicz9",
+		"@type": [
+			"cwrc:NaturalPerson",
+			"schema:Person"
+		],
+		"cwrc:hasName": "Melissa Tuniewicz"
+	},
+	"oa:motivatedBy": "oa:identifying",
+	"oa:hasTarget": {
+		"@id": "https://raw.githubusercontent.com/melisstuniewicz9/cultural-mapping-leaf-ver/main/chapter_09_toronto_the_good_in_the_fiction_and_life_of_grace_irwin_.xml?person_annotation_20261216210116731#Target",
+		"@type": "oa:SpecificResource",
+		"oa:hasSource": {
+			"@id": "https://raw.githubusercontent.com/melisstuniewicz9/cultural-mapping-leaf-ver/main/chapter_09_toronto_the_good_in_the_fiction_and_life_of_grace_irwin_.xml",
+			"@type": "dctypes:Text",
+			"dc:format": "text/xml"
+		},
+		"oa:renderedVia": {
+			"@id": "https://leaf-writer.leaf-vre.org",
+			"@type": "as:Application",
+			"rdfs:label": "LEAF-Writer",
+			"schema:softwareVersion": "4.3.2"
+		},
+		"oa:hasSelector": {
+			"@id": "https://raw.githubusercontent.com/melisstuniewicz9/cultural-mapping-leaf-ver/main/chapter_09_toronto_the_good_in_the_fiction_and_life_of_grace_irwin_.xml?person_annotation_20261216210116731#Selector",
+			"@type": "oa:XPathSelector",
+			"rdf:value": "TEI/text/body/div/p[7]/ref/persName[2]/persName"
+		}
+	},
+	"oa:hasBody": {
+		"@type": "cwrc:NaturalPerson",
+		"@id": "http://viaf.org/viaf/71644128",
 		"dc:format": "text/plain"
 	},
 	"as:generator": {
@@ -8528,7 +8607,7 @@
                 </p>
                 <p xml:id="p1346">
                     <ref target="#spatiality">
-                        <ref target="#authorship">
+                        
                             <ref target="#genre_lifeWriting">Announcing that she has <q>lived in only three permanent homes, all in <placeName key="Toronto’s" ref="https://sws.geonames.org/6167865">Toronto’s</placeName> west end, <ref target="#education">attended one public school, one high school, one university</ref>, [with her] teaching career in one school,</q>
                                 <persName>Irwin</persName>’s autobiography maintains that <q>change has flowed, been seen more clearly as change than it would against the confusion of an often altered background</q>
                                 <note place="inline">
@@ -8538,14 +8617,14 @@
                             <ref target="#voice_or_narration">The solid positioning and narrative attitude toward this sea of change distinguish and complicate <persName key="Irwin, Grace" ref="http://viaf.org/viaf/117350735">Irwin’s</persName> <placeName key="Toronto" ref="https://sws.geonames.org/6167865">Toronto</placeName>.</ref> Her <placeName key="Toronto" ref="https://sws.geonames.org/6167865">Toronto</placeName> supplies wha<persName key="Elizabeth Wilson" ref="http://viaf.org/viaf/110160241">t Elizabeth Wilson</persName> longs for, <q>spaces for face-to-face contact</q>
                             <note place="inline">
                                 <bibl><persName key="Wilson, Elizabeth, 1936-" ref="http://viaf.org/viaf/110160241" ana="webannotation:http://temp.lincsproject.ca/4KdW7Q5iMj9">Wilson</persName> 158</bibl>
-                            </note>; it fulfills <persName>John Clement Ball</persName>’s criterion as <q>the constitutive context for the self</q>
+                            </note>; it fulfills <persName><persName key="Ball, John Clement, 1960-...." ref="http://viaf.org/viaf/71644128">John Clement Ball</persName></persName>’s criterion as <q>the constitutive context for the self</q>
                             <note place="inline">
-                                <bibl>Ball 192</bibl>
+                                Ball 192
                             </note>. <ref target="#religion">But how does this city of church politics and biblically-fuelled wrangles, recalled childhood picnics and hikes, and close, venerated family ties unbroken until death meet what <persName key="Massey, Doreen B." ref="http://viaf.org/viaf/108499781">Doreen Massey</persName> articulates as <q>the full recognition of coeval others</q> and the responsibilities of <q>the essential openness of place to the beyond</q>
                                 <note place="inline">
                                     <bibl>216, 217</bibl>
                                 </note>?</ref>
-                        </ref>
+                        
                     </ref>
                 </p>
                 <p xml:id="p1347">
