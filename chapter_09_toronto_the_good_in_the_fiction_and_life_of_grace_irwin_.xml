@@ -8428,6 +8428,164 @@
 	}
 }]]>
         </rdf:Description>
+      
+        <rdf:Description rdf:datatype="http://www.w3.org/TR/json-ld/">
+          <![CDATA[{
+	"@context": {
+		"dcterms:created": {
+			"@type": "xsd:dateTime",
+			"@id": "dcterms:created"
+		},
+		"dcterms:issued": {
+			"@type": "xsd:dateTime",
+			"@id": "dcterms:issued"
+		},
+		"oa:motivatedBy": {
+			"@type": "oa:Motivation"
+		},
+		"@language": "en",
+		"rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+		"rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+		"as": "http://www.w3.org/ns/activitystreams#",
+		"cwrc": "http://sparql.cwrc.ca/ontologies/cwrc#",
+		"dc": "http://purl.org/dc/elements/1.1/",
+		"dcterms": "http://purl.org/dc/terms/",
+		"foaf": "http://xmlns.com/foaf/0.1/",
+		"geo": "http://www.geonames.org/ontology#",
+		"oa": "http://www.w3.org/ns/oa#",
+		"schema": "http://schema.org/",
+		"xsd": "http://www.w3.org/2001/XMLSchema#",
+		"fabio": "https://purl.org/spar/fabio#",
+		"bf": "http://www.openlinksw.com/schemas/bif#",
+		"cito": "https://sparontologies.github.io/cito/current/cito.html#",
+		"org": "http://www.w3.org/ns/org#"
+	},
+	"id": "https://raw.githubusercontent.com/melisstuniewicz9/cultural-mapping-leaf-ver/main/chapter_09_toronto_the_good_in_the_fiction_and_life_of_grace_irwin_.xml?person_annotation_20261216210145615",
+	"type": "oa:Annotation",
+	"dcterms:created": "2026-12-17T02:01:45.615Z",
+	"dcterms:modified": "2026-12-17T02:01:45.615Z",
+	"dcterms:creator": {
+		"@id": "https://github.com/melisstuniewicz9",
+		"@type": [
+			"cwrc:NaturalPerson",
+			"schema:Person"
+		],
+		"cwrc:hasName": "Melissa Tuniewicz"
+	},
+	"oa:motivatedBy": "oa:identifying",
+	"oa:hasTarget": {
+		"@id": "https://raw.githubusercontent.com/melisstuniewicz9/cultural-mapping-leaf-ver/main/chapter_09_toronto_the_good_in_the_fiction_and_life_of_grace_irwin_.xml?person_annotation_20261216210145615#Target",
+		"@type": "oa:SpecificResource",
+		"oa:hasSource": {
+			"@id": "https://raw.githubusercontent.com/melisstuniewicz9/cultural-mapping-leaf-ver/main/chapter_09_toronto_the_good_in_the_fiction_and_life_of_grace_irwin_.xml",
+			"@type": "dctypes:Text",
+			"dc:format": "text/xml"
+		},
+		"oa:renderedVia": {
+			"@id": "https://leaf-writer.leaf-vre.org",
+			"@type": "as:Application",
+			"rdfs:label": "LEAF-Writer",
+			"schema:softwareVersion": "4.3.2"
+		},
+		"oa:hasSelector": {
+			"@id": "https://raw.githubusercontent.com/melisstuniewicz9/cultural-mapping-leaf-ver/main/chapter_09_toronto_the_good_in_the_fiction_and_life_of_grace_irwin_.xml?person_annotation_20261216210145615#Selector",
+			"@type": "oa:XPathSelector",
+			"rdf:value": "TEI/text/body/div/p[7]/ref/note[2]/persName"
+		}
+	},
+	"oa:hasBody": {
+		"@type": "cwrc:NaturalPerson",
+		"@id": "http://viaf.org/viaf/71644128",
+		"dc:format": "text/plain"
+	},
+	"as:generator": {
+		"@id": "https://leaf-writer.leaf-vre.org",
+		"@type": "as:Application",
+		"rdfs:label": "LEAF-Writer",
+		"schema:url": "https://leaf-writer.lincsproject.ca/",
+		"schema:softwareVersion": "4.3.2"
+	}
+}]]>
+        </rdf:Description>
+      
+        <rdf:Description rdf:datatype="http://www.w3.org/TR/json-ld/">
+          <![CDATA[{
+	"@context": {
+		"dcterms:created": {
+			"@type": "xsd:dateTime",
+			"@id": "dcterms:created"
+		},
+		"dcterms:issued": {
+			"@type": "xsd:dateTime",
+			"@id": "dcterms:issued"
+		},
+		"oa:motivatedBy": {
+			"@type": "oa:Motivation"
+		},
+		"@language": "en",
+		"rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+		"rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+		"as": "http://www.w3.org/ns/activitystreams#",
+		"cwrc": "http://sparql.cwrc.ca/ontologies/cwrc#",
+		"dc": "http://purl.org/dc/elements/1.1/",
+		"dcterms": "http://purl.org/dc/terms/",
+		"foaf": "http://xmlns.com/foaf/0.1/",
+		"geo": "http://www.geonames.org/ontology#",
+		"oa": "http://www.w3.org/ns/oa#",
+		"schema": "http://schema.org/",
+		"xsd": "http://www.w3.org/2001/XMLSchema#",
+		"fabio": "https://purl.org/spar/fabio#",
+		"bf": "http://www.openlinksw.com/schemas/bif#",
+		"cito": "https://sparontologies.github.io/cito/current/cito.html#",
+		"org": "http://www.w3.org/ns/org#"
+	},
+	"id": "https://raw.githubusercontent.com/melisstuniewicz9/cultural-mapping-leaf-ver/main/chapter_09_toronto_the_good_in_the_fiction_and_life_of_grace_irwin_.xml?person_annotation_20261216210215890",
+	"type": "oa:Annotation",
+	"dcterms:created": "2026-12-17T02:02:15.890Z",
+	"dcterms:modified": "2026-12-17T02:02:15.890Z",
+	"dcterms:creator": {
+		"@id": "https://github.com/melisstuniewicz9",
+		"@type": [
+			"cwrc:NaturalPerson",
+			"schema:Person"
+		],
+		"cwrc:hasName": "Melissa Tuniewicz"
+	},
+	"oa:motivatedBy": "oa:identifying",
+	"oa:hasTarget": {
+		"@id": "https://raw.githubusercontent.com/melisstuniewicz9/cultural-mapping-leaf-ver/main/chapter_09_toronto_the_good_in_the_fiction_and_life_of_grace_irwin_.xml?person_annotation_20261216210215890#Target",
+		"@type": "oa:SpecificResource",
+		"oa:hasSource": {
+			"@id": "https://raw.githubusercontent.com/melisstuniewicz9/cultural-mapping-leaf-ver/main/chapter_09_toronto_the_good_in_the_fiction_and_life_of_grace_irwin_.xml",
+			"@type": "dctypes:Text",
+			"dc:format": "text/xml"
+		},
+		"oa:renderedVia": {
+			"@id": "https://leaf-writer.leaf-vre.org",
+			"@type": "as:Application",
+			"rdfs:label": "LEAF-Writer",
+			"schema:softwareVersion": "4.3.2"
+		},
+		"oa:hasSelector": {
+			"@id": "https://raw.githubusercontent.com/melisstuniewicz9/cultural-mapping-leaf-ver/main/chapter_09_toronto_the_good_in_the_fiction_and_life_of_grace_irwin_.xml?person_annotation_20261216210215890#Selector",
+			"@type": "oa:XPathSelector",
+			"rdf:value": "TEI/text/body/div/p[9]/ref/ref/ref/ref/note[2]/persName"
+		}
+	},
+	"oa:hasBody": {
+		"@type": "cwrc:NaturalPerson",
+		"@id": "http://viaf.org/viaf/108768118",
+		"dc:format": "text/plain"
+	},
+	"as:generator": {
+		"@id": "https://leaf-writer.leaf-vre.org",
+		"@type": "as:Application",
+		"rdfs:label": "LEAF-Writer",
+		"schema:url": "https://leaf-writer.lincsproject.ca/",
+		"schema:softwareVersion": "4.3.2"
+	}
+}]]>
+        </rdf:Description>
       </rdf:RDF></xenoData><encodingDesc>
             <projectDesc>
                 <p/>
@@ -8619,7 +8777,7 @@
                                 <bibl><persName key="Wilson, Elizabeth, 1936-" ref="http://viaf.org/viaf/110160241" ana="webannotation:http://temp.lincsproject.ca/4KdW7Q5iMj9">Wilson</persName> 158</bibl>
                             </note>; it fulfills <persName><persName key="Ball, John Clement, 1960-...." ref="http://viaf.org/viaf/71644128">John Clement Ball</persName></persName>’s criterion as <q>the constitutive context for the self</q>
                             <note place="inline">
-                                Ball 192
+                                <persName key="Ball" ref="http://viaf.org/viaf/71644128">Ball</persName> 192
                             </note>. <ref target="#religion">But how does this city of church politics and biblically-fuelled wrangles, recalled childhood picnics and hikes, and close, venerated family ties unbroken until death meet what <persName key="Massey, Doreen B." ref="http://viaf.org/viaf/108499781">Doreen Massey</persName> articulates as <q>the full recognition of coeval others</q> and the responsibilities of <q>the essential openness of place to the beyond</q>
                                 <note place="inline">
                                     <bibl>216, 217</bibl>
@@ -8658,7 +8816,7 @@
                                         <bibl>120</bibl>
                                     </note>. More than postcards of nostalgia, <persName key="Irwin, Grace, 1907-" ref="http://viaf.org/viaf/117350735">Irwin’s</persName> blending of locale and disposition comments acutely, often critically, on both. Such commentary could allow her particular social space to function as what <persName key="Smith, Michael P." ref="http://viaf.org/viaf/108768118">Smith</persName> calls <q>a cross-roads or meeting ground for the interplay of diverse localizing practices</q>
                                     <note place="inline">
-                                        <bibl>Smith 127</bibl>
+                                        <persName key="Smith 127" ref="http://viaf.org/viaf/108768118">Smith 127</persName>
                                     </note>.</ref>
                             </ref>
                         </ref>
@@ -8680,7 +8838,7 @@
                 <p xml:id="p1350">
                     <ref target="#characterization">
                         <ref target="#genre_novel">
-                            <ref target="#religion">Neither a romance nor the account of a flâneur, <title level="m">Least of All Saints</title> concerns the interplay of the city and human consciousness. Returning veteran, <orgName>Oxford</orgName> graduate, former employee of the <orgName>League of Nations</orgName>, Connington spends a lot of time walking—in search of himself, his vocation, his faith. Since his success as a preacher masks a lack of true conviction, faith follows vocation. <ref target="#spatiality">He saunters under the direction of the purposive narrator who has a direct line into his perceptions. Every point of his walking itinerary holds significance for this ruminative seeker—from the <placeName>Russell Hill Road</placeName> home he shares with his aunt and uncle, down <placeName>Avenue Road</placeName> to <placeName>Queen’s Park</placeName>, past the new <placeName>Hart House</placeName>, to <placeName><orgName key=" University College" ref="https://www.wikidata.org/wiki/Q3551334" ana="webannotation:http://temp.lincsproject.ca/qRIjswypkoH">University College</orgName></placeName>, <placeName>Gate House</placeName>, <placeName>Jackson Hall</placeName>, to <placeName><placeName key="Victoria University" ref="https://www.wikidata.org/wiki/Q3551503" ana="webannotation:http://temp.lincsproject.ca/dBH4dzVlush">Victoria College</placeName> chapel</placeName>, to <placeName>Shorncliffe United Church</placeName> (the stand-in for <orgName>Timothy Eaton Memorial Church</orgName>, perhaps), the prestigious scene of Connington’s first appointment as minister, and on to his delayed appearance at a <orgName><placeName key="Victoria University" ref="https://www.wikidata.org/wiki/Q3551503" ana="webannotation:http://temp.lincsproject.ca/FAdbGmOi0Ko">Victoria College</placeName></orgName> convocation at <placeName>Annesley Hall</placeName>, where he meets the <orgName key="Victoria University" ref="https://www.wikidata.org/wiki/Q3551503" ana="webannotation:http://temp.lincsproject.ca/KAdBPfeLMWi">Victoria</orgName> graduate, <persName>Cecily Ridout</persName>, who very shortly will become his wife. Each locale is the occasion for learning more about his determination and priggishness.</ref>
+                            Neither a romance nor the account of a flâneur, <title level="m">Least of All Saints</title> concerns the interplay of the city and human consciousness. Returning veteran, <orgName>Oxford</orgName> graduate, former employee of the <orgName>League of Nations</orgName>, Connington spends a lot of time walking—in search of himself, his vocation, his faith. Since his success as a preacher masks a lack of true conviction, faith follows vocation. <ref target="#spatiality">He saunters under the direction of the purposive narrator who has a direct line into his perceptions. Every point of his walking itinerary holds significance for this ruminative seeker—from the <placeName>Russell Hill Road</placeName> home he shares with his aunt and uncle, down <placeName>Avenue Road</placeName> to <placeName>Queen’s Park</placeName>, past the new <placeName>Hart House</placeName>, to <placeName><orgName key=" University College" ref="https://www.wikidata.org/wiki/Q3551334" ana="webannotation:http://temp.lincsproject.ca/qRIjswypkoH">University College</orgName></placeName>, <placeName>Gate House</placeName>, <placeName>Jackson Hall</placeName>, to <placeName><placeName key="Victoria University" ref="https://www.wikidata.org/wiki/Q3551503" ana="webannotation:http://temp.lincsproject.ca/dBH4dzVlush">Victoria College</placeName> chapel</placeName>, to <placeName>Shorncliffe United Church</placeName> (the stand-in for <orgName>Timothy Eaton Memorial Church</orgName>, perhaps), the prestigious scene of Connington’s first appointment as minister, and on to his delayed appearance at a <orgName><placeName key="Victoria University" ref="https://www.wikidata.org/wiki/Q3551503" ana="webannotation:http://temp.lincsproject.ca/FAdbGmOi0Ko">Victoria College</placeName></orgName> convocation at <placeName>Annesley Hall</placeName>, where he meets the <orgName key="Victoria University" ref="https://www.wikidata.org/wiki/Q3551503" ana="webannotation:http://temp.lincsproject.ca/KAdBPfeLMWi">Victoria</orgName> graduate, <persName>Cecily Ridout</persName>, who very shortly will become his wife. Each locale is the occasion for learning more about his determination and priggishness.</ref>
                                 <ref target="#education">He shocks his nominally observant relations with plans to study theology, expresses his intolerance for <q>the ‘arty’ set, a dreary imitation of sets he had seen in <placeName>England</placeName> the previous summer</q>
                                     <note place="inline">
                                         <bibl>
@@ -8696,7 +8854,7 @@
                                 </note>. But he also clarifies his pastoral ambitions, convincing his uncle that he does not anticipate <q>years of drudgery in the backwoods</q>; as he expostulates, <q>You must think I’m crazy. No, my philanthropic impulse doesn’t carry me as far as that, I assure you. It’s a city pulpit for me, or nothing. And believe me, I’ll get one. Does that convince you of the worldliness of my intentions?</q>
                                 <note place="inline">
                                     <bibl>28</bibl>
-                                </note>.</ref>
+                                </note>.
                         </ref>
                     </ref>
                 </p>
