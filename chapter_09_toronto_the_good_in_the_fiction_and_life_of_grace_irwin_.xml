@@ -8016,7 +8016,7 @@
 		"oa:hasSelector": {
 			"@id": "https://raw.githubusercontent.com/melisstuniewicz9/cultural-mapping-leaf-ver/main/chapter_09_toronto_the_good_in_the_fiction_and_life_of_grace_irwin_.xml?person_annotation_20261216204508093#Selector",
 			"@type": "oa:XPathSelector",
-			"rdf:value": "TEI/text/body/div/p[19]/ref/ref/ref/persName"
+			"rdf:value": "TEI/text/body/div/p[19]/ref/ref/persName"
 		}
 	},
 	"oa:hasBody": {
@@ -8549,7 +8549,7 @@
                 <p xml:id="p1358">
                     <ref target="#education">
                         <ref target="#theme_or_topic">
-                            <ref target="#genre_novel">Waring proves how well she knows the work of former Massey Commissioner <persName key="Neatby, Hilda, 1904-1975" ref="http://viaf.org/viaf/69761477">Hilda Neatby</persName> in her polemical indictment of education, <title level="m">So Little for the Mind</title>, which happened to be a best-selling imprint for <orgName>Clarke, Irwin</orgName>, the publishing firm Irwin’s brother co-founded. Taking up the cudgels for scholarly standards, she advocates education as a privilege, a lowered school-leaving age, competition, memory work, <q>the infinite power of words and their discovery</q>
+                            Waring proves how well she knows the work of former Massey Commissioner <persName key="Neatby, Hilda, 1904-1975" ref="http://viaf.org/viaf/69761477">Hilda Neatby</persName> in her polemical indictment of education, <title level="m">So Little for the Mind</title>, which happened to be a best-selling imprint for <orgName>Clarke, Irwin</orgName>, the publishing firm Irwin’s brother co-founded. Taking up the cudgels for scholarly standards, she advocates education as a privilege, a lowered school-leaving age, competition, memory work, <q>the infinite power of words and their discovery</q>
                                 <note place="inline">
                                     <bibl>
                                         <title level="m">In Little Place</title> 164</bibl>
@@ -8566,7 +8566,7 @@
                                     <note place="inline">
                                         <bibl>210, 214</bibl>
                                     </note>.</ref>
-                            </ref>
+                            
                         </ref>
                     </ref>
                 </p>
