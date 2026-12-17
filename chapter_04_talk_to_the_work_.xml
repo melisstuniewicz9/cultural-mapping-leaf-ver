@@ -5963,8 +5963,8 @@
                     </p>
                     <q type="block">
                         <ref target="#editions">Digital editions are designed from the start to include images of the manuscripts, inscriptions, other source materials, not only those available when the editor is at work but those which become available even after active work on the edition has ceased.…Even if we do not yet have an internationally recognized set of electronic identifiers for manuscripts, the print world has often produced unique names (e.g., <hi rend="small-caps">library</hi> + <hi rend="small-caps">number</hi>) that can later be converted into whatever standard identifiers appear. <note place="inline">
-                                <bibl>
-                                    <persName>Blackwell</persName> and <persName>Crane</persName> par. 62</bibl>
+                                
+                                    <persName>Blackwell</persName> and <persName>Crane</persName> par. 62
                             </note>
                         </ref>
                     </q>
