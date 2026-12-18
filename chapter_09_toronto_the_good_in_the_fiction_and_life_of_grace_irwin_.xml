@@ -12772,6 +12772,85 @@
 	}
 }]]>
         </rdf:Description>
+      
+        <rdf:Description rdf:datatype="http://www.w3.org/TR/json-ld/">
+          <![CDATA[{
+	"@context": {
+		"dcterms:created": {
+			"@type": "xsd:dateTime",
+			"@id": "dcterms:created"
+		},
+		"dcterms:issued": {
+			"@type": "xsd:dateTime",
+			"@id": "dcterms:issued"
+		},
+		"oa:motivatedBy": {
+			"@type": "oa:Motivation"
+		},
+		"@language": "en",
+		"rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+		"rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+		"as": "http://www.w3.org/ns/activitystreams#",
+		"cwrc": "http://sparql.cwrc.ca/ontologies/cwrc#",
+		"dc": "http://purl.org/dc/elements/1.1/",
+		"dcterms": "http://purl.org/dc/terms/",
+		"foaf": "http://xmlns.com/foaf/0.1/",
+		"geo": "http://www.geonames.org/ontology#",
+		"oa": "http://www.w3.org/ns/oa#",
+		"schema": "http://schema.org/",
+		"xsd": "http://www.w3.org/2001/XMLSchema#",
+		"fabio": "https://purl.org/spar/fabio#",
+		"bf": "http://www.openlinksw.com/schemas/bif#",
+		"cito": "https://sparontologies.github.io/cito/current/cito.html#",
+		"org": "http://www.w3.org/ns/org#"
+	},
+	"id": "https://raw.githubusercontent.com/melisstuniewicz9/cultural-mapping-leaf-ver/main/chapter_09_toronto_the_good_in_the_fiction_and_life_of_grace_irwin_.xml?organization_annotation_20261218003932984",
+	"type": "oa:Annotation",
+	"dcterms:created": "2026-12-18T05:39:32.984Z",
+	"dcterms:modified": "2026-12-18T05:39:32.984Z",
+	"dcterms:creator": {
+		"@id": "https://github.com/melisstuniewicz9",
+		"@type": [
+			"cwrc:NaturalPerson",
+			"schema:Person"
+		],
+		"cwrc:hasName": "Melissa Tuniewicz"
+	},
+	"oa:motivatedBy": "oa:identifying",
+	"oa:hasTarget": {
+		"@id": "https://raw.githubusercontent.com/melisstuniewicz9/cultural-mapping-leaf-ver/main/chapter_09_toronto_the_good_in_the_fiction_and_life_of_grace_irwin_.xml?organization_annotation_20261218003932984#Target",
+		"@type": "oa:SpecificResource",
+		"oa:hasSource": {
+			"@id": "https://raw.githubusercontent.com/melisstuniewicz9/cultural-mapping-leaf-ver/main/chapter_09_toronto_the_good_in_the_fiction_and_life_of_grace_irwin_.xml",
+			"@type": "dctypes:Text",
+			"dc:format": "text/xml"
+		},
+		"oa:renderedVia": {
+			"@id": "https://leaf-writer.leaf-vre.org",
+			"@type": "as:Application",
+			"rdfs:label": "LEAF-Writer",
+			"schema:softwareVersion": "4.3.2"
+		},
+		"oa:hasSelector": {
+			"@id": "https://raw.githubusercontent.com/melisstuniewicz9/cultural-mapping-leaf-ver/main/chapter_09_toronto_the_good_in_the_fiction_and_life_of_grace_irwin_.xml?organization_annotation_20261218003932984#Selector",
+			"@type": "oa:XPathSelector",
+			"rdf:value": "TEI/text/body/div/p[15]/ref/ref/ref/ref/ref/orgName"
+		}
+	},
+	"oa:hasBody": {
+		"@type": "org:Organization",
+		"@id": "http://www.wikidata.org/entity/Q14875435",
+		"dc:format": "text/plain"
+	},
+	"as:generator": {
+		"@id": "https://leaf-writer.leaf-vre.org",
+		"@type": "as:Application",
+		"rdfs:label": "LEAF-Writer",
+		"schema:url": "https://leaf-writer.lincsproject.ca/",
+		"schema:softwareVersion": "4.3.2"
+	}
+}]]>
+        </rdf:Description>
       </rdf:RDF></xenoData><encodingDesc>
             <projectDesc>
                 <p/>
@@ -13151,7 +13230,7 @@
                                     </note>. This time, however, the role of the penitent is reversed; Cecily admits she was wrong in hoping Connington would hold out for a better church. Another <placeName>Shorncliffe</placeName> marriage is on shakier ground. Connington, <q>absorbed in admiring contemplation of the neo-classical details of <orgName key="Eaton's" ref="https://www.wikidata.org/wiki/Q5146497" ana="webannotation:http://temp.lincsproject.ca/l0MwZp25lgk">Eaton</orgName>’s new <placeName key="College Street" ref="https://www.wikidata.org/wiki/Q2982979" ana="webannotation:http://temp.lincsproject.ca/8sWlBDStqJ3">College Street</placeName> store,</q> is viewing <q>the massive triumphal-arch entry with its Minerva head keystone</q>
                                     <note place="inline">
                                         <bibl>34</bibl>
-                                    </note> when a shy heiress enters the narrative; she is infatuated—imprudently, the reader is warned—with a callow unbeliever, who is also proven to be a playboy and a drunk. <ref target="#class_issue">The marriage, rushed into at the urging of the girl’s social-climbing mother, and the funeral after the bride’s honeymoon suicide are both Connington’s solemn duties at Shorncliffe. Along with old verities, old places are changing, as <placeName>Toronto</placeName> expands beyond his childhood memories: <q>The district west and north of <placeName key="Jane Street" ref="https://www.wikidata.org/wiki/Q121848458" ana="webannotation:http://temp.lincsproject.ca/AxRPxfX4dp3">Jane</placeName> and <placeName key="Bloor Street" ref="http://www.wikidata.org/entity/Q885416" ana="webannotation:http://temp.lincsproject.ca/S327PAB9Ht0">Bloor</placeName>…surprise[s] him</q>; <placeName key="Swansea" ref="https://www.wikidata.org/wiki/Q7653653" ana="webannotation:http://temp.lincsproject.ca/K44LLUv7Wm2">Swansea</placeName> is no longer <q>a dusty country road</q>; <placeName>Clendenan Hill</placeName> and <placeName>Quebec</placeName> are not <q>the end of the line…to hike to the <placeName>Humber</placeName> for corn roasts</q>
+                                    </note> when a shy heiress enters the narrative; she is infatuated—imprudently, the reader is warned—with a callow unbeliever, who is also proven to be a playboy and a drunk. <ref target="#class_issue">The marriage, rushed into at the urging of the girl’s social-climbing mother, and the funeral after the bride’s honeymoon suicide are both Connington’s solemn duties at Shorncliffe. Along with old verities, old places are changing, as Toronto expands beyond his childhood memories: <q>The district west and north of <placeName key="Jane Street" ref="https://www.wikidata.org/wiki/Q121848458" ana="webannotation:http://temp.lincsproject.ca/AxRPxfX4dp3">Jane</placeName> and <placeName key="Bloor Street" ref="http://www.wikidata.org/entity/Q885416" ana="webannotation:http://temp.lincsproject.ca/S327PAB9Ht0">Bloor</placeName>…surprise[s] him</q>; <placeName key="Swansea" ref="https://www.wikidata.org/wiki/Q7653653" ana="webannotation:http://temp.lincsproject.ca/K44LLUv7Wm2">Swansea</placeName> is no longer <q>a dusty country road</q>; <placeName>Clendenan Hill</placeName> and <placeName>Quebec</placeName> are not <q>the end of the line…to hike to the <placeName>Humber</placeName> for corn roasts</q>
                                         <note place="inline">
                                             <bibl>59</bibl>
                                         </note>. These observations lead Connington to conclude that <q>youngsters won’t have any open land for picnics around the city soon</q>
@@ -13176,7 +13255,7 @@
                                         <note place="inline">
                                             <bibl>
                                                 <title level="m">Contend with Horses</title> 69</bibl>
-                                        </note>. Called away from a lecture at <placeName>Victoria College chapel</placeName> to the emergency ward at St. Joseph’s Hospital where he learns of Cecily’s death at the outset, to putting down the telephone after having rejected re-marriage at the close, Connington faces a changed city throughout the novel. As the escort and guest of the widowed Beth at the opening night of <title level="m">King John</title> at the <placeName>Stratford Shakespeare Festival</placeName>, he senses more than <q>the anguish of <persName>Constance</persName> and the fearful innocence of <persName>Arthur</persName>
+                                        </note>. Called away from a lecture at <placeName>Victoria College chapel</placeName> to the emergency ward at <orgName key="St. Joseph's Health Centre" ref="http://www.wikidata.org/entity/Q14875435">St. Joseph’s Hospital</orgName> where he learns of Cecily’s death at the outset, to putting down the telephone after having rejected re-marriage at the close, Connington faces a changed city throughout the novel. As the escort and guest of the widowed Beth at the opening night of <title level="m">King John</title> at the <placeName>Stratford Shakespeare Festival</placeName>, he senses more than <q>the anguish of <persName>Constance</persName> and the fearful innocence of <persName>Arthur</persName>
                                         </q>
                                         <note place="inline">
                                             <bibl>108</bibl>
