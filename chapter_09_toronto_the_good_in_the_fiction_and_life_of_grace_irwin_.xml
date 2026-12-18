@@ -10228,7 +10228,7 @@
 		"oa:hasSelector": {
 			"@id": "https://raw.githubusercontent.com/melisstuniewicz9/cultural-mapping-leaf-ver/main/chapter_09_toronto_the_good_in_the_fiction_and_life_of_grace_irwin_.xml?place_annotation_20261217235154865#Selector",
 			"@type": "oa:XPathSelector",
-			"rdf:value": "TEI/text/body/div/p[17]/ref/ref/ref/ref/ref[3]/placeName[6]"
+			"rdf:value": "TEI/text/body/div/p[17]/ref/ref/ref/ref/ref[3]/placeName[7]"
 		}
 	},
 	"oa:hasBody": {
@@ -10307,7 +10307,7 @@
 		"oa:hasSelector": {
 			"@id": "https://raw.githubusercontent.com/melisstuniewicz9/cultural-mapping-leaf-ver/main/chapter_09_toronto_the_good_in_the_fiction_and_life_of_grace_irwin_.xml?place_annotation_20261217235208801#Selector",
 			"@type": "oa:XPathSelector",
-			"rdf:value": "TEI/text/body/div/p[17]/ref/ref/ref/ref/ref[3]/placeName[7]"
+			"rdf:value": "TEI/text/body/div/p[17]/ref/ref/ref/ref/ref[3]/placeName[8]"
 		}
 	},
 	"oa:hasBody": {
@@ -10386,7 +10386,7 @@
 		"oa:hasSelector": {
 			"@id": "https://raw.githubusercontent.com/melisstuniewicz9/cultural-mapping-leaf-ver/main/chapter_09_toronto_the_good_in_the_fiction_and_life_of_grace_irwin_.xml?place_annotation_20261217235224260#Selector",
 			"@type": "oa:XPathSelector",
-			"rdf:value": "TEI/text/body/div/p[17]/ref/ref/ref/ref/ref[3]/placeName[5]"
+			"rdf:value": "TEI/text/body/div/p[17]/ref/ref/ref/ref/ref[3]/placeName[6]"
 		}
 	},
 	"oa:hasBody": {
@@ -10471,6 +10471,243 @@
 	"oa:hasBody": {
 		"@type": "cwrc:RealPlace",
 		"@id": "http://www.wikidata.org/entity/Q18148886",
+		"dc:format": "text/plain"
+	},
+	"as:generator": {
+		"@id": "https://leaf-writer.leaf-vre.org",
+		"@type": "as:Application",
+		"rdfs:label": "LEAF-Writer",
+		"schema:url": "https://leaf-writer.lincsproject.ca/",
+		"schema:softwareVersion": "4.3.2"
+	}
+}]]>
+        </rdf:Description>
+      
+        <rdf:Description rdf:datatype="http://www.w3.org/TR/json-ld/">
+          <![CDATA[{
+	"@context": {
+		"dcterms:created": {
+			"@type": "xsd:dateTime",
+			"@id": "dcterms:created"
+		},
+		"dcterms:issued": {
+			"@type": "xsd:dateTime",
+			"@id": "dcterms:issued"
+		},
+		"oa:motivatedBy": {
+			"@type": "oa:Motivation"
+		},
+		"@language": "en",
+		"rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+		"rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+		"as": "http://www.w3.org/ns/activitystreams#",
+		"cwrc": "http://sparql.cwrc.ca/ontologies/cwrc#",
+		"dc": "http://purl.org/dc/elements/1.1/",
+		"dcterms": "http://purl.org/dc/terms/",
+		"foaf": "http://xmlns.com/foaf/0.1/",
+		"geo": "http://www.geonames.org/ontology#",
+		"oa": "http://www.w3.org/ns/oa#",
+		"schema": "http://schema.org/",
+		"xsd": "http://www.w3.org/2001/XMLSchema#",
+		"fabio": "https://purl.org/spar/fabio#",
+		"bf": "http://www.openlinksw.com/schemas/bif#",
+		"cito": "https://sparontologies.github.io/cito/current/cito.html#",
+		"org": "http://www.w3.org/ns/org#"
+	},
+	"id": "https://raw.githubusercontent.com/melisstuniewicz9/cultural-mapping-leaf-ver/main/chapter_09_toronto_the_good_in_the_fiction_and_life_of_grace_irwin_.xml?place_annotation_20261217235345748",
+	"type": "oa:Annotation",
+	"dcterms:created": "2026-12-18T04:53:45.748Z",
+	"dcterms:modified": "2026-12-18T04:53:45.748Z",
+	"dcterms:creator": {
+		"@id": "https://github.com/melisstuniewicz9",
+		"@type": [
+			"cwrc:NaturalPerson",
+			"schema:Person"
+		],
+		"cwrc:hasName": "Melissa Tuniewicz"
+	},
+	"oa:motivatedBy": "oa:identifying",
+	"oa:hasTarget": {
+		"@id": "https://raw.githubusercontent.com/melisstuniewicz9/cultural-mapping-leaf-ver/main/chapter_09_toronto_the_good_in_the_fiction_and_life_of_grace_irwin_.xml?place_annotation_20261217235345748#Target",
+		"@type": "oa:SpecificResource",
+		"oa:hasSource": {
+			"@id": "https://raw.githubusercontent.com/melisstuniewicz9/cultural-mapping-leaf-ver/main/chapter_09_toronto_the_good_in_the_fiction_and_life_of_grace_irwin_.xml",
+			"@type": "dctypes:Text",
+			"dc:format": "text/xml"
+		},
+		"oa:renderedVia": {
+			"@id": "https://leaf-writer.leaf-vre.org",
+			"@type": "as:Application",
+			"rdfs:label": "LEAF-Writer",
+			"schema:softwareVersion": "4.3.2"
+		},
+		"oa:hasSelector": {
+			"@id": "https://raw.githubusercontent.com/melisstuniewicz9/cultural-mapping-leaf-ver/main/chapter_09_toronto_the_good_in_the_fiction_and_life_of_grace_irwin_.xml?place_annotation_20261217235345748#Selector",
+			"@type": "oa:XPathSelector",
+			"rdf:value": "TEI/text/body/div/p[17]/ref/ref/ref/ref/ref[3]/placeName[5]"
+		}
+	},
+	"oa:hasBody": {
+		"@type": "cwrc:RealPlace",
+		"@id": "https://www.geonames.org/6127580/rosedale.html",
+		"dc:format": "text/plain"
+	},
+	"as:generator": {
+		"@id": "https://leaf-writer.leaf-vre.org",
+		"@type": "as:Application",
+		"rdfs:label": "LEAF-Writer",
+		"schema:url": "https://leaf-writer.lincsproject.ca/",
+		"schema:softwareVersion": "4.3.2"
+	}
+}]]>
+        </rdf:Description>
+      
+        <rdf:Description rdf:datatype="http://www.w3.org/TR/json-ld/">
+          <![CDATA[{
+	"@context": {
+		"dcterms:created": {
+			"@type": "xsd:dateTime",
+			"@id": "dcterms:created"
+		},
+		"dcterms:issued": {
+			"@type": "xsd:dateTime",
+			"@id": "dcterms:issued"
+		},
+		"oa:motivatedBy": {
+			"@type": "oa:Motivation"
+		},
+		"@language": "en",
+		"rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+		"rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+		"as": "http://www.w3.org/ns/activitystreams#",
+		"cwrc": "http://sparql.cwrc.ca/ontologies/cwrc#",
+		"dc": "http://purl.org/dc/elements/1.1/",
+		"dcterms": "http://purl.org/dc/terms/",
+		"foaf": "http://xmlns.com/foaf/0.1/",
+		"geo": "http://www.geonames.org/ontology#",
+		"oa": "http://www.w3.org/ns/oa#",
+		"schema": "http://schema.org/",
+		"xsd": "http://www.w3.org/2001/XMLSchema#",
+		"fabio": "https://purl.org/spar/fabio#",
+		"bf": "http://www.openlinksw.com/schemas/bif#",
+		"cito": "https://sparontologies.github.io/cito/current/cito.html#",
+		"org": "http://www.w3.org/ns/org#"
+	},
+	"id": "https://raw.githubusercontent.com/melisstuniewicz9/cultural-mapping-leaf-ver/main/chapter_09_toronto_the_good_in_the_fiction_and_life_of_grace_irwin_.xml?place_annotation_20261217235405894",
+	"type": "oa:Annotation",
+	"dcterms:created": "2026-12-18T04:54:05.894Z",
+	"dcterms:modified": "2026-12-18T04:54:05.894Z",
+	"dcterms:creator": {
+		"@id": "https://github.com/melisstuniewicz9",
+		"@type": [
+			"cwrc:NaturalPerson",
+			"schema:Person"
+		],
+		"cwrc:hasName": "Melissa Tuniewicz"
+	},
+	"oa:motivatedBy": "oa:identifying",
+	"oa:hasTarget": {
+		"@id": "https://raw.githubusercontent.com/melisstuniewicz9/cultural-mapping-leaf-ver/main/chapter_09_toronto_the_good_in_the_fiction_and_life_of_grace_irwin_.xml?place_annotation_20261217235405894#Target",
+		"@type": "oa:SpecificResource",
+		"oa:hasSource": {
+			"@id": "https://raw.githubusercontent.com/melisstuniewicz9/cultural-mapping-leaf-ver/main/chapter_09_toronto_the_good_in_the_fiction_and_life_of_grace_irwin_.xml",
+			"@type": "dctypes:Text",
+			"dc:format": "text/xml"
+		},
+		"oa:renderedVia": {
+			"@id": "https://leaf-writer.leaf-vre.org",
+			"@type": "as:Application",
+			"rdfs:label": "LEAF-Writer",
+			"schema:softwareVersion": "4.3.2"
+		},
+		"oa:hasSelector": {
+			"@id": "https://raw.githubusercontent.com/melisstuniewicz9/cultural-mapping-leaf-ver/main/chapter_09_toronto_the_good_in_the_fiction_and_life_of_grace_irwin_.xml?place_annotation_20261217235405894#Selector",
+			"@type": "oa:XPathSelector",
+			"rdf:value": "TEI/text/body/div/p[17]/ref/ref/ref/ref/ref[3]/placeName[3]"
+		}
+	},
+	"oa:hasBody": {
+		"@type": "cwrc:RealPlace",
+		"@id": "https://sws.geonames.org/5978391",
+		"dc:format": "text/plain"
+	},
+	"as:generator": {
+		"@id": "https://leaf-writer.leaf-vre.org",
+		"@type": "as:Application",
+		"rdfs:label": "LEAF-Writer",
+		"schema:url": "https://leaf-writer.lincsproject.ca/",
+		"schema:softwareVersion": "4.3.2"
+	}
+}]]>
+        </rdf:Description>
+      
+        <rdf:Description rdf:datatype="http://www.w3.org/TR/json-ld/">
+          <![CDATA[{
+	"@context": {
+		"dcterms:created": {
+			"@type": "xsd:dateTime",
+			"@id": "dcterms:created"
+		},
+		"dcterms:issued": {
+			"@type": "xsd:dateTime",
+			"@id": "dcterms:issued"
+		},
+		"oa:motivatedBy": {
+			"@type": "oa:Motivation"
+		},
+		"@language": "en",
+		"rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+		"rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+		"as": "http://www.w3.org/ns/activitystreams#",
+		"cwrc": "http://sparql.cwrc.ca/ontologies/cwrc#",
+		"dc": "http://purl.org/dc/elements/1.1/",
+		"dcterms": "http://purl.org/dc/terms/",
+		"foaf": "http://xmlns.com/foaf/0.1/",
+		"geo": "http://www.geonames.org/ontology#",
+		"oa": "http://www.w3.org/ns/oa#",
+		"schema": "http://schema.org/",
+		"xsd": "http://www.w3.org/2001/XMLSchema#",
+		"fabio": "https://purl.org/spar/fabio#",
+		"bf": "http://www.openlinksw.com/schemas/bif#",
+		"cito": "https://sparontologies.github.io/cito/current/cito.html#",
+		"org": "http://www.w3.org/ns/org#"
+	},
+	"id": "https://raw.githubusercontent.com/melisstuniewicz9/cultural-mapping-leaf-ver/main/chapter_09_toronto_the_good_in_the_fiction_and_life_of_grace_irwin_.xml?place_annotation_20261217235421094",
+	"type": "oa:Annotation",
+	"dcterms:created": "2026-12-18T04:54:21.094Z",
+	"dcterms:modified": "2026-12-18T04:54:21.094Z",
+	"dcterms:creator": {
+		"@id": "https://github.com/melisstuniewicz9",
+		"@type": [
+			"cwrc:NaturalPerson",
+			"schema:Person"
+		],
+		"cwrc:hasName": "Melissa Tuniewicz"
+	},
+	"oa:motivatedBy": "oa:identifying",
+	"oa:hasTarget": {
+		"@id": "https://raw.githubusercontent.com/melisstuniewicz9/cultural-mapping-leaf-ver/main/chapter_09_toronto_the_good_in_the_fiction_and_life_of_grace_irwin_.xml?place_annotation_20261217235421094#Target",
+		"@type": "oa:SpecificResource",
+		"oa:hasSource": {
+			"@id": "https://raw.githubusercontent.com/melisstuniewicz9/cultural-mapping-leaf-ver/main/chapter_09_toronto_the_good_in_the_fiction_and_life_of_grace_irwin_.xml",
+			"@type": "dctypes:Text",
+			"dc:format": "text/xml"
+		},
+		"oa:renderedVia": {
+			"@id": "https://leaf-writer.leaf-vre.org",
+			"@type": "as:Application",
+			"rdfs:label": "LEAF-Writer",
+			"schema:softwareVersion": "4.3.2"
+		},
+		"oa:hasSelector": {
+			"@id": "https://raw.githubusercontent.com/melisstuniewicz9/cultural-mapping-leaf-ver/main/chapter_09_toronto_the_good_in_the_fiction_and_life_of_grace_irwin_.xml?place_annotation_20261217235421094#Selector",
+			"@type": "oa:XPathSelector",
+			"rdf:value": "TEI/text/body/div/p[17]/ref/ref/ref/ref/ref[3]/placeName[2]"
+		}
+	},
+	"oa:hasBody": {
+		"@type": "cwrc:RealPlace",
+		"@id": "http://www.wikidata.org/entity/Q1617812",
 		"dc:format": "text/plain"
 	},
 	"as:generator": {
@@ -10956,15 +11193,15 @@
                         <ref target="#tone_or_style">
                             <ref target="#intertextuality">
                                 <ref target="#genre_novel">
-                                    <ref target="#childhood">With the novel’s mixture of <ref target="#voice_or_narration">first- and third-person narration</ref>, Waring and <persName>Irwin</persName> revisit childhood, positioning individuals within segments of a metropolis changed radically by the <date cert="high" from="1950-01-01" to="1959-12-31">1950s</date>.</ref>
+                                    <ref target="#childhood">With the novel’s mixture of <ref target="#voice_or_narration">first- and third-person narration</ref>, Waring and Irwin revisit childhood, positioning individuals within segments of a metropolis changed radically by the <date cert="high" from="1950-01-01" to="1959-12-31">1950s</date>.</ref>
                                     <ref target="#religion">Irwin’s developed yet exuberant Methodist conscience recreates a past presided over by a revered though melancholic father and a warmly hospitable, necessarily frugal mother.</ref>
-                                    <ref target="#spatiality">Hers was a <placeName key="Toronto" ref="https://www.geonames.org/6167865/toronto.html">Toronto</placeName> of picnics, hikes, and amusement parks. Whether for Sunday afternoon walks or family picnics, <placeName>High Park</placeName>, <q>Howard’s blessed legacy</q>
+                                    <ref target="#spatiality">Hers was a <placeName key="Toronto" ref="https://www.geonames.org/6167865/toronto.html">Toronto</placeName> of picnics, hikes, and amusement parks. Whether for Sunday afternoon walks or family picnics, <placeName key="High Park" ref="http://www.wikidata.org/entity/Q1617812">High Park</placeName>, <q>Howard’s blessed legacy</q>
                                         <note place="inline">
                                             <bibl>
                                                 <title level="m">In Little Place</title> 73</bibl>
-                                        </note>, was a favourite, lore-filled destination. She charts their hiking routes to the <placeName>Humber River</placeName> with cartographic detail, her precision indicating repetition and immense fondness. From her vantage point in contemporary <q>
+                                        </note>, was a favourite, lore-filled destination. She charts their hiking routes to the <placeName key="Humber River" ref="https://sws.geonames.org/5978391">Humber River</placeName> with cartographic detail, her precision indicating repetition and immense fondness. From her vantage point in contemporary <q>
                                             Metropolitan <placeName key="Toronto" ref="https://www.geonames.org/6167865/toronto.html">Toronto</placeName>,</q> Waring recasts <q>a largely motorless Toronto</q> where her mother’s <q>urge for outdoor life</q> and her father’s need to be near the city resulted in memorable and unique family camping experiences: 
-                                            <placeName key="Ashbridge's Bay" ref="http://www.wikidata.org/entity/Q18148886">Ashbridge’s Bay</placeName>, or central Rosedale, or the top of <placeName key="Scarborough Bluffs Park" ref="https://sws.geonames.org/6141897">Scarboro Bluffs</placeName> in two outmoded streetcars, purchased as a bargain by my father instead of tents, afforded then more primitive camping life than is now permitted by the effeminacies of existence in <placeName key="Muskoka" ref="https://sws.geonames.org/6084938">Muskoka</placeName> or <placeName key="Haliburton" ref="https://sws.geonames.org/5969390">Haliburton</placeName>
+                                            <placeName key="Ashbridge's Bay" ref="http://www.wikidata.org/entity/Q18148886">Ashbridge’s Bay</placeName>, or central <placeName key="Rosedale" ref="https://www.geonames.org/6127580/rosedale.html">Rosedale</placeName>, or the top of <placeName key="Scarborough Bluffs Park" ref="https://sws.geonames.org/6141897">Scarboro Bluffs</placeName> in two outmoded streetcars, purchased as a bargain by my father instead of tents, afforded then more primitive camping life than is now permitted by the effeminacies of existence in <placeName key="Muskoka" ref="https://sws.geonames.org/6084938">Muskoka</placeName> or <placeName key="Haliburton" ref="https://sws.geonames.org/5969390">Haliburton</placeName>
                                         
                                         <note place="inline">
                                             <bibl>79</bibl>
