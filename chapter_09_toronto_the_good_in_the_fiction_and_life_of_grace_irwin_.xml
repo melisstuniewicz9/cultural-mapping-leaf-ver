@@ -12456,6 +12456,85 @@
 	}
 }]]>
         </rdf:Description>
+      
+        <rdf:Description rdf:datatype="http://www.w3.org/TR/json-ld/">
+          <![CDATA[{
+	"@context": {
+		"dcterms:created": {
+			"@type": "xsd:dateTime",
+			"@id": "dcterms:created"
+		},
+		"dcterms:issued": {
+			"@type": "xsd:dateTime",
+			"@id": "dcterms:issued"
+		},
+		"oa:motivatedBy": {
+			"@type": "oa:Motivation"
+		},
+		"@language": "en",
+		"rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+		"rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+		"as": "http://www.w3.org/ns/activitystreams#",
+		"cwrc": "http://sparql.cwrc.ca/ontologies/cwrc#",
+		"dc": "http://purl.org/dc/elements/1.1/",
+		"dcterms": "http://purl.org/dc/terms/",
+		"foaf": "http://xmlns.com/foaf/0.1/",
+		"geo": "http://www.geonames.org/ontology#",
+		"oa": "http://www.w3.org/ns/oa#",
+		"schema": "http://schema.org/",
+		"xsd": "http://www.w3.org/2001/XMLSchema#",
+		"fabio": "https://purl.org/spar/fabio#",
+		"bf": "http://www.openlinksw.com/schemas/bif#",
+		"cito": "https://sparontologies.github.io/cito/current/cito.html#",
+		"org": "http://www.w3.org/ns/org#"
+	},
+	"id": "https://raw.githubusercontent.com/melisstuniewicz9/cultural-mapping-leaf-ver/main/chapter_09_toronto_the_good_in_the_fiction_and_life_of_grace_irwin_.xml?place_annotation_20261218003230445",
+	"type": "oa:Annotation",
+	"dcterms:created": "2026-12-18T05:32:30.445Z",
+	"dcterms:modified": "2026-12-18T05:32:30.445Z",
+	"dcterms:creator": {
+		"@id": "https://github.com/melisstuniewicz9",
+		"@type": [
+			"cwrc:NaturalPerson",
+			"schema:Person"
+		],
+		"cwrc:hasName": "Melissa Tuniewicz"
+	},
+	"oa:motivatedBy": "oa:identifying",
+	"oa:hasTarget": {
+		"@id": "https://raw.githubusercontent.com/melisstuniewicz9/cultural-mapping-leaf-ver/main/chapter_09_toronto_the_good_in_the_fiction_and_life_of_grace_irwin_.xml?place_annotation_20261218003230445#Target",
+		"@type": "oa:SpecificResource",
+		"oa:hasSource": {
+			"@id": "https://raw.githubusercontent.com/melisstuniewicz9/cultural-mapping-leaf-ver/main/chapter_09_toronto_the_good_in_the_fiction_and_life_of_grace_irwin_.xml",
+			"@type": "dctypes:Text",
+			"dc:format": "text/xml"
+		},
+		"oa:renderedVia": {
+			"@id": "https://leaf-writer.leaf-vre.org",
+			"@type": "as:Application",
+			"rdfs:label": "LEAF-Writer",
+			"schema:softwareVersion": "4.3.2"
+		},
+		"oa:hasSelector": {
+			"@id": "https://raw.githubusercontent.com/melisstuniewicz9/cultural-mapping-leaf-ver/main/chapter_09_toronto_the_good_in_the_fiction_and_life_of_grace_irwin_.xml?place_annotation_20261218003230445#Selector",
+			"@type": "oa:XPathSelector",
+			"rdf:value": "TEI/text/body/div/p[14]/ref/ref/ref/ref[3]/placeName"
+		}
+	},
+	"oa:hasBody": {
+		"@type": "cwrc:RealPlace",
+		"@id": "https://sws.geonames.org/5975015",
+		"dc:format": "text/plain"
+	},
+	"as:generator": {
+		"@id": "https://leaf-writer.leaf-vre.org",
+		"@type": "as:Application",
+		"rdfs:label": "LEAF-Writer",
+		"schema:url": "https://leaf-writer.lincsproject.ca/",
+		"schema:softwareVersion": "4.3.2"
+	}
+}]]>
+        </rdf:Description>
       </rdf:RDF></xenoData><encodingDesc>
             <projectDesc>
                 <p/>
@@ -12821,7 +12900,7 @@
                                 </ref>. <ref target="#history">Set largely in the <date cert="high" from="1930-01-01" to="1930-12-31">1930s</date> as <q>the depression hit[s]</q>
                                     <note place="inline">
                                         <bibl>28</bibl>
-                                    </note>, the narrative details Connington’s overriding of management board objections to welcome thirty transients to the basement of Shorncliffe. But this novel is more calibrated around disjunctions and changes—in Connington’s marriage, his ministry, and the city itself. <ref target="#spatiality">As a couple, the Conningtons enjoy 1930s entertainments, hearing contralto <persName>Sigrid Onegin</persName> at <placeName>Massey Hall</placeName> and seeing <persName>Hubert Henry Davies</persName>’s <title level="m">Mollusc</title> at <placeName>Hart House</placeName>.</ref> But growing tensions at the church disrupt their union. Before their separation Cecily warns her husband against <q>a melancholy pleasure from being a suffering saint,</q> but it is only in his subsequent walk in High Park, past the <placeName>Duke of Devonshire’s Gate</placeName>, the bob-sled run and the toboggan slides, to the <q>reflective waters of <placeName>Grenadier Pond</placeName>
+                                    </note>, the narrative details Connington’s overriding of management board objections to welcome thirty transients to the basement of Shorncliffe. But this novel is more calibrated around disjunctions and changes—in Connington’s marriage, his ministry, and the city itself. <ref target="#spatiality">As a couple, the Conningtons enjoy 1930s entertainments, hearing contralto <persName>Sigrid Onegin</persName> at <placeName>Massey Hall</placeName> and seeing <persName>Hubert Henry Davies</persName>’s <title level="m">Mollusc</title> at <placeName>Hart House</placeName>.</ref> But growing tensions at the church disrupt their union. Before their separation Cecily warns her husband against <q>a melancholy pleasure from being a suffering saint,</q> but it is only in his subsequent walk in <placeName key="High Park" ref="https://sws.geonames.org/5975015">High Park</placeName>, past the <placeName>Duke of Devonshire’s Gate</placeName>, the bob-sled run and the toboggan slides, to the <q>reflective waters of <placeName>Grenadier Pond</placeName>
                                     </q> that this historic pleasure place prompts the realization that he wants neither <q>a public hearing</q> nor <q>an outright clash</q>
                                     <note place="inline">
                                         <bibl>189, 190</bibl>
