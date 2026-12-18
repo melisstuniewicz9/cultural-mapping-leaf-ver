@@ -5036,6 +5036,164 @@
 	}
 }]]>
         </rdf:Description>
+      
+        <rdf:Description rdf:datatype="http://www.w3.org/TR/json-ld/">
+          <![CDATA[{
+	"@context": {
+		"dcterms:created": {
+			"@type": "xsd:dateTime",
+			"@id": "dcterms:created"
+		},
+		"dcterms:issued": {
+			"@type": "xsd:dateTime",
+			"@id": "dcterms:issued"
+		},
+		"oa:motivatedBy": {
+			"@type": "oa:Motivation"
+		},
+		"@language": "en",
+		"rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+		"rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+		"as": "http://www.w3.org/ns/activitystreams#",
+		"cwrc": "http://sparql.cwrc.ca/ontologies/cwrc#",
+		"dc": "http://purl.org/dc/elements/1.1/",
+		"dcterms": "http://purl.org/dc/terms/",
+		"foaf": "http://xmlns.com/foaf/0.1/",
+		"geo": "http://www.geonames.org/ontology#",
+		"oa": "http://www.w3.org/ns/oa#",
+		"schema": "http://schema.org/",
+		"xsd": "http://www.w3.org/2001/XMLSchema#",
+		"fabio": "https://purl.org/spar/fabio#",
+		"bf": "http://www.openlinksw.com/schemas/bif#",
+		"cito": "https://sparontologies.github.io/cito/current/cito.html#",
+		"org": "http://www.w3.org/ns/org#"
+	},
+	"id": "https://raw.githubusercontent.com/melisstuniewicz9/cultural-mapping-leaf-ver/main/chapter_03_an_interactive_materialist-semiotic_archive_leaf.xml?work_annotation_20261218000143573",
+	"type": "oa:Annotation",
+	"dcterms:created": "2026-12-18T05:01:43.573Z",
+	"dcterms:modified": "2026-12-18T05:01:43.573Z",
+	"dcterms:creator": {
+		"@id": "https://github.com/melisstuniewicz9",
+		"@type": [
+			"cwrc:NaturalPerson",
+			"schema:Person"
+		],
+		"cwrc:hasName": "Melissa Tuniewicz"
+	},
+	"oa:motivatedBy": "oa:identifying",
+	"oa:hasTarget": {
+		"@id": "https://raw.githubusercontent.com/melisstuniewicz9/cultural-mapping-leaf-ver/main/chapter_03_an_interactive_materialist-semiotic_archive_leaf.xml?work_annotation_20261218000143573#Target",
+		"@type": "oa:SpecificResource",
+		"oa:hasSource": {
+			"@id": "https://raw.githubusercontent.com/melisstuniewicz9/cultural-mapping-leaf-ver/main/chapter_03_an_interactive_materialist-semiotic_archive_leaf.xml",
+			"@type": "dctypes:Text",
+			"dc:format": "text/xml"
+		},
+		"oa:renderedVia": {
+			"@id": "https://leaf-writer.leaf-vre.org",
+			"@type": "as:Application",
+			"rdfs:label": "LEAF-Writer",
+			"schema:softwareVersion": "4.3.2"
+		},
+		"oa:hasSelector": {
+			"@id": "https://raw.githubusercontent.com/melisstuniewicz9/cultural-mapping-leaf-ver/main/chapter_03_an_interactive_materialist-semiotic_archive_leaf.xml?work_annotation_20261218000143573#Selector",
+			"@type": "oa:XPathSelector",
+			"rdf:value": "TEI/text/body/div/div[2]/p[10]/ref/ref/title"
+		}
+	},
+	"oa:hasBody": {
+		"@type": "bf:Title",
+		"@id": "http://viaf.org/viaf/8139150869813322190005",
+		"dc:format": "text/plain"
+	},
+	"as:generator": {
+		"@id": "https://leaf-writer.leaf-vre.org",
+		"@type": "as:Application",
+		"rdfs:label": "LEAF-Writer",
+		"schema:url": "https://leaf-writer.lincsproject.ca/",
+		"schema:softwareVersion": "4.3.2"
+	}
+}]]>
+        </rdf:Description>
+      
+        <rdf:Description rdf:datatype="http://www.w3.org/TR/json-ld/">
+          <![CDATA[{
+	"@context": {
+		"dcterms:created": {
+			"@type": "xsd:dateTime",
+			"@id": "dcterms:created"
+		},
+		"dcterms:issued": {
+			"@type": "xsd:dateTime",
+			"@id": "dcterms:issued"
+		},
+		"oa:motivatedBy": {
+			"@type": "oa:Motivation"
+		},
+		"@language": "en",
+		"rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+		"rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+		"as": "http://www.w3.org/ns/activitystreams#",
+		"cwrc": "http://sparql.cwrc.ca/ontologies/cwrc#",
+		"dc": "http://purl.org/dc/elements/1.1/",
+		"dcterms": "http://purl.org/dc/terms/",
+		"foaf": "http://xmlns.com/foaf/0.1/",
+		"geo": "http://www.geonames.org/ontology#",
+		"oa": "http://www.w3.org/ns/oa#",
+		"schema": "http://schema.org/",
+		"xsd": "http://www.w3.org/2001/XMLSchema#",
+		"fabio": "https://purl.org/spar/fabio#",
+		"bf": "http://www.openlinksw.com/schemas/bif#",
+		"cito": "https://sparontologies.github.io/cito/current/cito.html#",
+		"org": "http://www.w3.org/ns/org#"
+	},
+	"id": "https://raw.githubusercontent.com/melisstuniewicz9/cultural-mapping-leaf-ver/main/chapter_03_an_interactive_materialist-semiotic_archive_leaf.xml?place_annotation_20261218000159043",
+	"type": "oa:Annotation",
+	"dcterms:created": "2026-12-18T05:01:59.043Z",
+	"dcterms:modified": "2026-12-18T05:01:59.043Z",
+	"dcterms:creator": {
+		"@id": "https://github.com/melisstuniewicz9",
+		"@type": [
+			"cwrc:NaturalPerson",
+			"schema:Person"
+		],
+		"cwrc:hasName": "Melissa Tuniewicz"
+	},
+	"oa:motivatedBy": "oa:identifying",
+	"oa:hasTarget": {
+		"@id": "https://raw.githubusercontent.com/melisstuniewicz9/cultural-mapping-leaf-ver/main/chapter_03_an_interactive_materialist-semiotic_archive_leaf.xml?place_annotation_20261218000159043#Target",
+		"@type": "oa:SpecificResource",
+		"oa:hasSource": {
+			"@id": "https://raw.githubusercontent.com/melisstuniewicz9/cultural-mapping-leaf-ver/main/chapter_03_an_interactive_materialist-semiotic_archive_leaf.xml",
+			"@type": "dctypes:Text",
+			"dc:format": "text/xml"
+		},
+		"oa:renderedVia": {
+			"@id": "https://leaf-writer.leaf-vre.org",
+			"@type": "as:Application",
+			"rdfs:label": "LEAF-Writer",
+			"schema:softwareVersion": "4.3.2"
+		},
+		"oa:hasSelector": {
+			"@id": "https://raw.githubusercontent.com/melisstuniewicz9/cultural-mapping-leaf-ver/main/chapter_03_an_interactive_materialist-semiotic_archive_leaf.xml?place_annotation_20261218000159043#Selector",
+			"@type": "oa:XPathSelector",
+			"rdf:value": "TEI/text/body/div/div[2]/p[10]/ref/ref/placeName"
+		}
+	},
+	"oa:hasBody": {
+		"@type": "cwrc:RealPlace",
+		"@id": "http://www.wikidata.org/entity/Q2110325",
+		"dc:format": "text/plain"
+	},
+	"as:generator": {
+		"@id": "https://leaf-writer.leaf-vre.org",
+		"@type": "as:Application",
+		"rdfs:label": "LEAF-Writer",
+		"schema:url": "https://leaf-writer.lincsproject.ca/",
+		"schema:softwareVersion": "4.3.2"
+	}
+}]]>
+        </rdf:Description>
       </rdf:RDF></xenoData><encodingDesc>
             <projectDesc>
                 <p/>
@@ -5323,7 +5481,7 @@
                         </note>.</p>
                     <p xml:id="p1150">
                         <ref target="#intellectual_history">
-                            <ref target="#genre_performance"><persName key="Palk, Nancy" ref="http://viaf.org/viaf/171998404" ana="webannotation:http://temp.lincsproject.ca/LJFyMpYhiqh">Palk</persName>’s White Biting Dog likewise referenced the play’s <orgName key="Tarragon Theatre" ref="http://viaf.org/viaf/126499746" ana="webannotation:http://temp.lincsproject.ca/f7yWUE8JFfP">Tarragon</orgName> premiere, most vividly in Poddubiuk’s evocation of <persName key="Lepage, Sue" ref="https://www.wikidata.org/wiki/Q56761403" ana="webannotation:http://temp.lincsproject.ca/9dwKnv4FV27">Sue LePage’s</persName> original set. Poddubiuk adapted LePage’s rendering of the Bloor Street Viaduct, using the crisscross pattern that had appeared on LePage’s arched, ceiling level <q>girders</q> as an element of the posts, which suggested both the bridge and the corners of the protagonist’s home in the 2011 production. <ref target="tone_or_style">This design gesture arguably extended the original production’s manipulation of stage reality, suggesting that <persName key="Palk, Nancy" ref="http://viaf.org/viaf/171998404" ana="webannotation:http://temp.lincsproject.ca/VzqKZS5RBeg">Palk</persName> and Poddubiuk took seriously the principle (as Poddubiuk explained to <persName key="Palk, Nancy" ref="http://viaf.org/viaf/171998404" ana="webannotation:http://temp.lincsproject.ca/0cRBAZMiHN4">Palk</persName>) that <q>it’s not realism</q> (Soulpepper, <title level="a">White Biting Dog</title>; see also our comments in <title level="a">Visualizing Theatre Historiography</title>)</ref>.<note xml:id="n137" place="end">On <persName key="Thompson, Judith" ref="http://viaf.org/viaf/66498292" ana="webannotation:http://temp.lincsproject.ca/J8CQnx6Zezg">Thompson</persName>’s style and its relationship to Tarragon Theatre’s aesthetic, see <title key="Knowles, Richard Paul" ref="http://viaf.org/viaf/51820035" ana="webannotation:http://temp.lincsproject.ca/JSS288wHE7I">Knowles</title> <bibl>
+                            <ref target="#genre_performance"><persName key="Palk, Nancy" ref="http://viaf.org/viaf/171998404" ana="webannotation:http://temp.lincsproject.ca/LJFyMpYhiqh">Palk</persName>’s <title key="Thompson, Judith, 1954- | White biting dog" ref="http://viaf.org/viaf/8139150869813322190005">White Biting Dog</title> likewise referenced the play’s <orgName key="Tarragon Theatre" ref="http://viaf.org/viaf/126499746" ana="webannotation:http://temp.lincsproject.ca/f7yWUE8JFfP">Tarragon</orgName> premiere, most vividly in Poddubiuk’s evocation of <persName key="Lepage, Sue" ref="https://www.wikidata.org/wiki/Q56761403" ana="webannotation:http://temp.lincsproject.ca/9dwKnv4FV27">Sue LePage’s</persName> original set. Poddubiuk adapted LePage’s rendering of the <placeName key="Prince Edward Viaduct" ref="http://www.wikidata.org/entity/Q2110325">Bloor Street Viaduct,</placeName> using the crisscross pattern that had appeared on LePage’s arched, ceiling level <q>girders</q> as an element of the posts, which suggested both the bridge and the corners of the protagonist’s home in the 2011 production. <ref target="tone_or_style">This design gesture arguably extended the original production’s manipulation of stage reality, suggesting that <persName key="Palk, Nancy" ref="http://viaf.org/viaf/171998404" ana="webannotation:http://temp.lincsproject.ca/VzqKZS5RBeg">Palk</persName> and Poddubiuk took seriously the principle (as Poddubiuk explained to <persName key="Palk, Nancy" ref="http://viaf.org/viaf/171998404" ana="webannotation:http://temp.lincsproject.ca/0cRBAZMiHN4">Palk</persName>) that <q>it’s not realism</q> (Soulpepper, White Biting Dog; see also our comments in <title level="a">Visualizing Theatre Historiography</title>)</ref>.<note xml:id="n137" place="end">On <persName key="Thompson, Judith" ref="http://viaf.org/viaf/66498292" ana="webannotation:http://temp.lincsproject.ca/J8CQnx6Zezg">Thompson</persName>’s style and its relationship to Tarragon Theatre’s aesthetic, see <title key="Knowles, Richard Paul" ref="http://viaf.org/viaf/51820035" ana="webannotation:http://temp.lincsproject.ca/JSS288wHE7I">Knowles</title> <bibl>
                                         <title level="a">Introduction</title>
                                     </bibl>. By 1995, all of <persName key="Thompson, Judith" ref="http://viaf.org/viaf/66498292" ana="webannotation:http://temp.lincsproject.ca/iyuukjfB4Ju">Thompson</persName>’s plays (save for the <q>anomalous</q> productions of <title level="m">The Crackwalker</title> and <title level="m">Habitat</title>) had premiered at Tarragon <bibl>Knowles, <title level="a">Introduction</title> xiii</bibl>. More recently, <title level="m">Palace of the End</title> received its premiere at <orgName key="Canadian Stage Company" ref="http://viaf.org/viaf/154697046" ana="webannotation:http://temp.lincsproject.ca/MzXf7p5hnsH">the Canadian Stage Company</orgName> in 2008, but it is not surprising that<ref target="#tone_or_style"> in her early career <persName key="Thompson, Judith" ref="http://viaf.org/viaf/66498292" ana="webannotation:http://temp.lincsproject.ca/KqNPBKNZ1k0">Thompson</persName> maintained a close link to <orgName key="Tarragon Theatre" ref="http://viaf.org/viaf/126499746" ana="webannotation:http://temp.lincsproject.ca/0uQOlS2miDB">Tarragon</orgName> because her aesthetic, which stretches the limits of naturalism in subtle ways, became a signature of sorts for <orgName key="Tarragon Theatre" ref="http://viaf.org/viaf/126499746" ana="webannotation:http://temp.lincsproject.ca/Ymx2snFXWxP">Tarragon Theatre</orgName>. Following <persName key="Glassco, Bill." ref="http://viaf.org/viaf/22041534" ana="webannotation:http://temp.lincsproject.ca/KlfCqLu6ivA">Glassco</persName>, <orgName key="Tarragon Theatre" ref="http://viaf.org/viaf/126499746" ana="webannotation:http://temp.lincsproject.ca/lYPdFvtJ9EB">Tarragon</orgName>’s second artistic director <persName key="Kareda, Urjo." ref="http://viaf.org/viaf/104278167" ana="webannotation:http://temp.lincsproject.ca/gSOZsNVInSC">Urjo Kareda</persName> claimed a <q>mysterious richness</q> in his theatre’s naturalistic plays <bibl>qtd. in <title key="Knowles, Richard Paul" ref="http://viaf.org/viaf/51820035" ana="webannotation:http://temp.lincsproject.ca/XalE4HxvRJv">Knowles</title>, <hi rend="italic">Reading </hi>136</bibl>. Though <persName key="Thompson, Judith" ref="http://viaf.org/viaf/66498292" ana="webannotation:http://temp.lincsproject.ca/AwcjbwN2lP2">Thompson</persName>’s work often is described as <q>magic realism</q> (see, for example, Maufort), her work still <q>rarely break[s] through</q> the <q>boundaries of naturalism</q>
                                         <bibl><title key="Knowles, Richard Paul" ref="http://viaf.org/viaf/51820035" ana="webannotation:http://temp.lincsproject.ca/PRF07Ll4erb">Knowles</title>, <title level="m">Reading</title> 136</bibl>
