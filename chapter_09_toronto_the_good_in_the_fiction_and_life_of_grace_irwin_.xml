@@ -10008,6 +10008,164 @@
 	}
 }]]>
         </rdf:Description>
+      
+        <rdf:Description rdf:datatype="http://www.w3.org/TR/json-ld/">
+          <![CDATA[{
+	"@context": {
+		"dcterms:created": {
+			"@type": "xsd:dateTime",
+			"@id": "dcterms:created"
+		},
+		"dcterms:issued": {
+			"@type": "xsd:dateTime",
+			"@id": "dcterms:issued"
+		},
+		"oa:motivatedBy": {
+			"@type": "oa:Motivation"
+		},
+		"@language": "en",
+		"rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+		"rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+		"as": "http://www.w3.org/ns/activitystreams#",
+		"cwrc": "http://sparql.cwrc.ca/ontologies/cwrc#",
+		"dc": "http://purl.org/dc/elements/1.1/",
+		"dcterms": "http://purl.org/dc/terms/",
+		"foaf": "http://xmlns.com/foaf/0.1/",
+		"geo": "http://www.geonames.org/ontology#",
+		"oa": "http://www.w3.org/ns/oa#",
+		"schema": "http://schema.org/",
+		"xsd": "http://www.w3.org/2001/XMLSchema#",
+		"fabio": "https://purl.org/spar/fabio#",
+		"bf": "http://www.openlinksw.com/schemas/bif#",
+		"cito": "https://sparontologies.github.io/cito/current/cito.html#",
+		"org": "http://www.w3.org/ns/org#"
+	},
+	"id": "https://raw.githubusercontent.com/melisstuniewicz9/cultural-mapping-leaf-ver/main/chapter_09_toronto_the_good_in_the_fiction_and_life_of_grace_irwin_.xml?person_annotation_20261217235032645",
+	"type": "oa:Annotation",
+	"dcterms:created": "2026-12-18T04:50:32.645Z",
+	"dcterms:modified": "2026-12-18T04:50:32.645Z",
+	"dcterms:creator": {
+		"@id": "https://github.com/melisstuniewicz9",
+		"@type": [
+			"cwrc:NaturalPerson",
+			"schema:Person"
+		],
+		"cwrc:hasName": "Melissa Tuniewicz"
+	},
+	"oa:motivatedBy": "oa:identifying",
+	"oa:hasTarget": {
+		"@id": "https://raw.githubusercontent.com/melisstuniewicz9/cultural-mapping-leaf-ver/main/chapter_09_toronto_the_good_in_the_fiction_and_life_of_grace_irwin_.xml?person_annotation_20261217235032645#Target",
+		"@type": "oa:SpecificResource",
+		"oa:hasSource": {
+			"@id": "https://raw.githubusercontent.com/melisstuniewicz9/cultural-mapping-leaf-ver/main/chapter_09_toronto_the_good_in_the_fiction_and_life_of_grace_irwin_.xml",
+			"@type": "dctypes:Text",
+			"dc:format": "text/xml"
+		},
+		"oa:renderedVia": {
+			"@id": "https://leaf-writer.leaf-vre.org",
+			"@type": "as:Application",
+			"rdfs:label": "LEAF-Writer",
+			"schema:softwareVersion": "4.3.2"
+		},
+		"oa:hasSelector": {
+			"@id": "https://raw.githubusercontent.com/melisstuniewicz9/cultural-mapping-leaf-ver/main/chapter_09_toronto_the_good_in_the_fiction_and_life_of_grace_irwin_.xml?person_annotation_20261217235032645#Selector",
+			"@type": "oa:XPathSelector",
+			"rdf:value": "TEI/text/body/div/q/ref/ref/persName"
+		}
+	},
+	"oa:hasBody": {
+		"@type": "cwrc:NaturalPerson",
+		"@id": "http://viaf.org/viaf/22144877",
+		"dc:format": "text/plain"
+	},
+	"as:generator": {
+		"@id": "https://leaf-writer.leaf-vre.org",
+		"@type": "as:Application",
+		"rdfs:label": "LEAF-Writer",
+		"schema:url": "https://leaf-writer.lincsproject.ca/",
+		"schema:softwareVersion": "4.3.2"
+	}
+}]]>
+        </rdf:Description>
+      
+        <rdf:Description rdf:datatype="http://www.w3.org/TR/json-ld/">
+          <![CDATA[{
+	"@context": {
+		"dcterms:created": {
+			"@type": "xsd:dateTime",
+			"@id": "dcterms:created"
+		},
+		"dcterms:issued": {
+			"@type": "xsd:dateTime",
+			"@id": "dcterms:issued"
+		},
+		"oa:motivatedBy": {
+			"@type": "oa:Motivation"
+		},
+		"@language": "en",
+		"rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+		"rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+		"as": "http://www.w3.org/ns/activitystreams#",
+		"cwrc": "http://sparql.cwrc.ca/ontologies/cwrc#",
+		"dc": "http://purl.org/dc/elements/1.1/",
+		"dcterms": "http://purl.org/dc/terms/",
+		"foaf": "http://xmlns.com/foaf/0.1/",
+		"geo": "http://www.geonames.org/ontology#",
+		"oa": "http://www.w3.org/ns/oa#",
+		"schema": "http://schema.org/",
+		"xsd": "http://www.w3.org/2001/XMLSchema#",
+		"fabio": "https://purl.org/spar/fabio#",
+		"bf": "http://www.openlinksw.com/schemas/bif#",
+		"cito": "https://sparontologies.github.io/cito/current/cito.html#",
+		"org": "http://www.w3.org/ns/org#"
+	},
+	"id": "https://raw.githubusercontent.com/melisstuniewicz9/cultural-mapping-leaf-ver/main/chapter_09_toronto_the_good_in_the_fiction_and_life_of_grace_irwin_.xml?person_annotation_20261217235047219",
+	"type": "oa:Annotation",
+	"dcterms:created": "2026-12-18T04:50:47.219Z",
+	"dcterms:modified": "2026-12-18T04:50:47.219Z",
+	"dcterms:creator": {
+		"@id": "https://github.com/melisstuniewicz9",
+		"@type": [
+			"cwrc:NaturalPerson",
+			"schema:Person"
+		],
+		"cwrc:hasName": "Melissa Tuniewicz"
+	},
+	"oa:motivatedBy": "oa:identifying",
+	"oa:hasTarget": {
+		"@id": "https://raw.githubusercontent.com/melisstuniewicz9/cultural-mapping-leaf-ver/main/chapter_09_toronto_the_good_in_the_fiction_and_life_of_grace_irwin_.xml?person_annotation_20261217235047219#Target",
+		"@type": "oa:SpecificResource",
+		"oa:hasSource": {
+			"@id": "https://raw.githubusercontent.com/melisstuniewicz9/cultural-mapping-leaf-ver/main/chapter_09_toronto_the_good_in_the_fiction_and_life_of_grace_irwin_.xml",
+			"@type": "dctypes:Text",
+			"dc:format": "text/xml"
+		},
+		"oa:renderedVia": {
+			"@id": "https://leaf-writer.leaf-vre.org",
+			"@type": "as:Application",
+			"rdfs:label": "LEAF-Writer",
+			"schema:softwareVersion": "4.3.2"
+		},
+		"oa:hasSelector": {
+			"@id": "https://raw.githubusercontent.com/melisstuniewicz9/cultural-mapping-leaf-ver/main/chapter_09_toronto_the_good_in_the_fiction_and_life_of_grace_irwin_.xml?person_annotation_20261217235047219#Selector",
+			"@type": "oa:XPathSelector",
+			"rdf:value": "TEI/text/body/div/p[18]/ref/ref/ref/ref/persName[2]"
+		}
+	},
+	"oa:hasBody": {
+		"@type": "cwrc:NaturalPerson",
+		"@id": "http://viaf.org/viaf/22144877",
+		"dc:format": "text/plain"
+	},
+	"as:generator": {
+		"@id": "https://leaf-writer.leaf-vre.org",
+		"@type": "as:Application",
+		"rdfs:label": "LEAF-Writer",
+		"schema:url": "https://leaf-writer.lincsproject.ca/",
+		"schema:softwareVersion": "4.3.2"
+	}
+}]]>
+        </rdf:Description>
       </rdf:RDF></xenoData><encodingDesc>
             <projectDesc>
                 <p/>
@@ -10490,7 +10648,7 @@
                                                 <title level="m">In Little Place</title> 73</bibl>
                                         </note>, was a favourite, lore-filled destination. She charts their hiking routes to the <placeName>Humber River</placeName> with cartographic detail, her precision indicating repetition and immense fondness. From her vantage point in contemporary <q>
                                             Metropolitan <placeName key="Toronto" ref="https://www.geonames.org/6167865/toronto.html">Toronto</placeName>,</q> Waring recasts <q>a largely motorless Toronto</q> where her mother’s <q>urge for outdoor life</q> and her father’s need to be near the city resulted in memorable and unique family camping experiences: <q>
-                                            <placeName>Ashbridge’s Bay</placeName>, or <placeName>central <placeName key="Rosedale" ref="https://www.wikidata.org/wiki/Q3066528" ana="webannotation:http://temp.lincsproject.ca/vCCeOfAcy2j">Rosedale</placeName></placeName>, or the top of <placeName>Scarboro Bluffs</placeName> in two outmoded streetcars, purchased as a bargain by my father instead of tents, afforded then more primitive camping life than is now permitted by the effeminacies of existence in <placeName>Muskoka</placeName> or <placeName>Haliburton</placeName>
+                                            <placeName>Ashbridge’s Bay</placeName>, or <placeName>central <placeName key="Rosedale" ref="https://www.wikidata.org/wiki/Q3066528" ana="webannotation:http://temp.lincsproject.ca/vCCeOfAcy2j">Rosedale</placeName></placeName>, or the top of <placeName>Scarboro Bluffs</placeName> in two outmoded streetcars, purchased as a bargain by my father instead of tents, afforded then more primitive camping life than is now permitted by the effeminacies of existence in Muskoka or <placeName>Haliburton</placeName>
                                         </q>
                                         <note place="inline">
                                             <bibl>79</bibl>
@@ -10507,14 +10665,14 @@
                                 <ref target="#characterization">
                                     <ref target="#education">Waring’s climactic moment is her tour-de-force performance as a panelist on a <orgName key="Canadian Broadcasting Corporation" ref="http://www.wikidata.org/entity/Q461761" ana="webannotation:http://temp.lincsproject.ca/EkVruxoLZMp">Canadian Broadcasting Corporation</orgName> (<abbr>CBC</abbr>) television talk show, <hi rend="italic">
                                             <title level="m">Everybody’s Agora</title>
-                                        </hi>, in a live telecast devoted to the superior preparations of contemporary education.</ref> The event supplies another occasion for <persName>Irwin</persName>’s ventriloquizing through Waring, who proves to be as dedicated a reader of <persName>C.S. Lewis</persName> as Connington. After having been <q>transformed by the heavy pancake make-up into a sort of wax-works replica,</q> Waring considers the studio preparation, debating with herself about a sense of belonging and acceptance:</ref>
+                                        </hi>, in a live telecast devoted to the superior preparations of contemporary education.</ref> The event supplies another occasion for <persName>Irwin</persName>’s ventriloquizing through Waring, who proves to be as dedicated a reader of <persName key="Lewis, C.S. (Clive Staples), 1898-1963." ref="http://viaf.org/viaf/22144877">C.S. Lewis</persName> as Connington. After having been <q>transformed by the heavy pancake make-up into a sort of wax-works replica,</q> Waring considers the studio preparation, debating with herself about a sense of belonging and acceptance:</ref>
                             </ref>
                         </ref>
                     </ref>
                 </p>
                 <q type="block">
                     <ref target="#intertextuailty">
-                        <ref target="#religion">Another aspect of the phenomenon C.S. Lewis had discussed in <title level="m">The Inner Ring</title>! How every group, every profession, had its circle, those who had arrived, those who knew the ropes, those who talked, and in some cases invented, its special language or jargon. And on their own ground at least, they were the priests and priestesses who could admit or exclude the uninitiate. <note place="inline">
+                        <ref target="#religion">Another aspect of the phenomenon <persName key="Lewis, C.S. (Clive Staples), 1898-1963." ref="http://viaf.org/viaf/22144877">C.S. Lewis</persName> had discussed in <title level="m">The Inner Ring</title>! How every group, every profession, had its circle, those who had arrived, those who knew the ropes, those who talked, and in some cases invented, its special language or jargon. And on their own ground at least, they were the priests and priestesses who could admit or exclude the uninitiate. <note place="inline">
                                 <bibl>
                                     <title level="m">In Little Place</title> 155</bibl>
                             </note>
