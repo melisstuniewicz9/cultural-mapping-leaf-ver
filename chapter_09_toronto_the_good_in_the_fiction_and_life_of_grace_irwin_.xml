@@ -12597,7 +12597,7 @@
 		"oa:hasSelector": {
 			"@id": "https://raw.githubusercontent.com/melisstuniewicz9/cultural-mapping-leaf-ver/main/chapter_09_toronto_the_good_in_the_fiction_and_life_of_grace_irwin_.xml?person_annotation_20261218003418252#Selector",
 			"@type": "oa:XPathSelector",
-			"rdf:value": "TEI/text/body/div/p[15]/ref/ref/ref/ref/ref/persName[4]"
+			"rdf:value": "TEI/text/body/div/p[15]/ref/ref/ref/ref/ref/persName[3]"
 		}
 	},
 	"oa:hasBody": {
@@ -13088,6 +13088,164 @@
 	}
 }]]>
         </rdf:Description>
+      
+        <rdf:Description rdf:datatype="http://www.w3.org/TR/json-ld/">
+          <![CDATA[{
+	"@context": {
+		"dcterms:created": {
+			"@type": "xsd:dateTime",
+			"@id": "dcterms:created"
+		},
+		"dcterms:issued": {
+			"@type": "xsd:dateTime",
+			"@id": "dcterms:issued"
+		},
+		"oa:motivatedBy": {
+			"@type": "oa:Motivation"
+		},
+		"@language": "en",
+		"rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+		"rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+		"as": "http://www.w3.org/ns/activitystreams#",
+		"cwrc": "http://sparql.cwrc.ca/ontologies/cwrc#",
+		"dc": "http://purl.org/dc/elements/1.1/",
+		"dcterms": "http://purl.org/dc/terms/",
+		"foaf": "http://xmlns.com/foaf/0.1/",
+		"geo": "http://www.geonames.org/ontology#",
+		"oa": "http://www.w3.org/ns/oa#",
+		"schema": "http://schema.org/",
+		"xsd": "http://www.w3.org/2001/XMLSchema#",
+		"fabio": "https://purl.org/spar/fabio#",
+		"bf": "http://www.openlinksw.com/schemas/bif#",
+		"cito": "https://sparontologies.github.io/cito/current/cito.html#",
+		"org": "http://www.w3.org/ns/org#"
+	},
+	"id": "https://raw.githubusercontent.com/melisstuniewicz9/cultural-mapping-leaf-ver/main/chapter_09_toronto_the_good_in_the_fiction_and_life_of_grace_irwin_.xml?place_annotation_20261218004301640",
+	"type": "oa:Annotation",
+	"dcterms:created": "2026-12-18T05:43:01.640Z",
+	"dcterms:modified": "2026-12-18T05:43:01.640Z",
+	"dcterms:creator": {
+		"@id": "https://github.com/melisstuniewicz9",
+		"@type": [
+			"cwrc:NaturalPerson",
+			"schema:Person"
+		],
+		"cwrc:hasName": "Melissa Tuniewicz"
+	},
+	"oa:motivatedBy": "oa:identifying",
+	"oa:hasTarget": {
+		"@id": "https://raw.githubusercontent.com/melisstuniewicz9/cultural-mapping-leaf-ver/main/chapter_09_toronto_the_good_in_the_fiction_and_life_of_grace_irwin_.xml?place_annotation_20261218004301640#Target",
+		"@type": "oa:SpecificResource",
+		"oa:hasSource": {
+			"@id": "https://raw.githubusercontent.com/melisstuniewicz9/cultural-mapping-leaf-ver/main/chapter_09_toronto_the_good_in_the_fiction_and_life_of_grace_irwin_.xml",
+			"@type": "dctypes:Text",
+			"dc:format": "text/xml"
+		},
+		"oa:renderedVia": {
+			"@id": "https://leaf-writer.leaf-vre.org",
+			"@type": "as:Application",
+			"rdfs:label": "LEAF-Writer",
+			"schema:softwareVersion": "4.3.2"
+		},
+		"oa:hasSelector": {
+			"@id": "https://raw.githubusercontent.com/melisstuniewicz9/cultural-mapping-leaf-ver/main/chapter_09_toronto_the_good_in_the_fiction_and_life_of_grace_irwin_.xml?place_annotation_20261218004301640#Selector",
+			"@type": "oa:XPathSelector",
+			"rdf:value": "TEI/text/body/div/p[14]/ref/ref/ref/ref[3]/ref[2]/placeName[2]"
+		}
+	},
+	"oa:hasBody": {
+		"@type": "cwrc:RealPlace",
+		"@id": "https://www.wikidata.org/wiki/Q7653653",
+		"dc:format": "text/plain"
+	},
+	"as:generator": {
+		"@id": "https://leaf-writer.leaf-vre.org",
+		"@type": "as:Application",
+		"rdfs:label": "LEAF-Writer",
+		"schema:url": "https://leaf-writer.lincsproject.ca/",
+		"schema:softwareVersion": "4.3.2"
+	}
+}]]>
+        </rdf:Description>
+      
+        <rdf:Description rdf:datatype="http://www.w3.org/TR/json-ld/">
+          <![CDATA[{
+	"@context": {
+		"dcterms:created": {
+			"@type": "xsd:dateTime",
+			"@id": "dcterms:created"
+		},
+		"dcterms:issued": {
+			"@type": "xsd:dateTime",
+			"@id": "dcterms:issued"
+		},
+		"oa:motivatedBy": {
+			"@type": "oa:Motivation"
+		},
+		"@language": "en",
+		"rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+		"rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+		"as": "http://www.w3.org/ns/activitystreams#",
+		"cwrc": "http://sparql.cwrc.ca/ontologies/cwrc#",
+		"dc": "http://purl.org/dc/elements/1.1/",
+		"dcterms": "http://purl.org/dc/terms/",
+		"foaf": "http://xmlns.com/foaf/0.1/",
+		"geo": "http://www.geonames.org/ontology#",
+		"oa": "http://www.w3.org/ns/oa#",
+		"schema": "http://schema.org/",
+		"xsd": "http://www.w3.org/2001/XMLSchema#",
+		"fabio": "https://purl.org/spar/fabio#",
+		"bf": "http://www.openlinksw.com/schemas/bif#",
+		"cito": "https://sparontologies.github.io/cito/current/cito.html#",
+		"org": "http://www.w3.org/ns/org#"
+	},
+	"id": "https://raw.githubusercontent.com/melisstuniewicz9/cultural-mapping-leaf-ver/main/chapter_09_toronto_the_good_in_the_fiction_and_life_of_grace_irwin_.xml?place_annotation_20261218004331641",
+	"type": "oa:Annotation",
+	"dcterms:created": "2026-12-18T05:43:31.641Z",
+	"dcterms:modified": "2026-12-18T05:43:31.641Z",
+	"dcterms:creator": {
+		"@id": "https://github.com/melisstuniewicz9",
+		"@type": [
+			"cwrc:NaturalPerson",
+			"schema:Person"
+		],
+		"cwrc:hasName": "Melissa Tuniewicz"
+	},
+	"oa:motivatedBy": "oa:identifying",
+	"oa:hasTarget": {
+		"@id": "https://raw.githubusercontent.com/melisstuniewicz9/cultural-mapping-leaf-ver/main/chapter_09_toronto_the_good_in_the_fiction_and_life_of_grace_irwin_.xml?place_annotation_20261218004331641#Target",
+		"@type": "oa:SpecificResource",
+		"oa:hasSource": {
+			"@id": "https://raw.githubusercontent.com/melisstuniewicz9/cultural-mapping-leaf-ver/main/chapter_09_toronto_the_good_in_the_fiction_and_life_of_grace_irwin_.xml",
+			"@type": "dctypes:Text",
+			"dc:format": "text/xml"
+		},
+		"oa:renderedVia": {
+			"@id": "https://leaf-writer.leaf-vre.org",
+			"@type": "as:Application",
+			"rdfs:label": "LEAF-Writer",
+			"schema:softwareVersion": "4.3.2"
+		},
+		"oa:hasSelector": {
+			"@id": "https://raw.githubusercontent.com/melisstuniewicz9/cultural-mapping-leaf-ver/main/chapter_09_toronto_the_good_in_the_fiction_and_life_of_grace_irwin_.xml?place_annotation_20261218004331641#Selector",
+			"@type": "oa:XPathSelector",
+			"rdf:value": "TEI/text/body/div/p[14]/ref/ref/ref/ref[3]/ref[2]/placeName[4]"
+		}
+	},
+	"oa:hasBody": {
+		"@type": "cwrc:RealPlace",
+		"@id": "https://sws.geonames.org/6325494",
+		"dc:format": "text/plain"
+	},
+	"as:generator": {
+		"@id": "https://leaf-writer.leaf-vre.org",
+		"@type": "as:Application",
+		"rdfs:label": "LEAF-Writer",
+		"schema:url": "https://leaf-writer.lincsproject.ca/",
+		"schema:softwareVersion": "4.3.2"
+	}
+}]]>
+        </rdf:Description>
       </rdf:RDF></xenoData><encodingDesc>
             <projectDesc>
                 <p/>
@@ -13467,7 +13625,7 @@
                                     </note>. This time, however, the role of the penitent is reversed; Cecily admits she was wrong in hoping Connington would hold out for a better church. Another <placeName>Shorncliffe</placeName> marriage is on shakier ground. Connington, <q>absorbed in admiring contemplation of the neo-classical details of <orgName key="Eaton's" ref="https://www.wikidata.org/wiki/Q5146497" ana="webannotation:http://temp.lincsproject.ca/l0MwZp25lgk">Eaton</orgName>’s new <placeName key="College Street" ref="https://www.wikidata.org/wiki/Q2982979" ana="webannotation:http://temp.lincsproject.ca/8sWlBDStqJ3">College Street</placeName> store,</q> is viewing <q>the massive triumphal-arch entry with its Minerva head keystone</q>
                                     <note place="inline">
                                         <bibl>34</bibl>
-                                    </note> when a shy heiress enters the narrative; she is infatuated—imprudently, the reader is warned—with a callow unbeliever, who is also proven to be a playboy and a drunk. <ref target="#class_issue">The marriage, rushed into at the urging of the girl’s social-climbing mother, and the funeral after the bride’s honeymoon suicide are both Connington’s solemn duties at Shorncliffe. Along with old verities, old places are changing, as <placeName key="Toronto" ref="https://sws.geonames.org/6167865">Toronto</placeName> expands beyond his childhood memories: <q>The district west and north of <placeName key="Jane" ref="https://www.wikidata.org/wiki/Q1041807">Jane</placeName> and <placeName key="Bloor West Village" ref="https://sws.geonames.org/7870880">Bloor</placeName>…surprise[s] him</q>; Swansea is no longer <q>a dusty country road</q>; <placeName>Clendenan Hill</placeName> and <placeName>Quebec</placeName> are not <q>the end of the line…to hike to the <placeName>Humber</placeName> for corn roasts</q>
+                                    </note> when a shy heiress enters the narrative; she is infatuated—imprudently, the reader is warned—with a callow unbeliever, who is also proven to be a playboy and a drunk. <ref target="#class_issue">The marriage, rushed into at the urging of the girl’s social-climbing mother, and the funeral after the bride’s honeymoon suicide are both Connington’s solemn duties at Shorncliffe. Along with old verities, old places are changing, as <placeName key="Toronto" ref="https://sws.geonames.org/6167865">Toronto</placeName> expands beyond his childhood memories: <q>The district west and north of <placeName key="Jane" ref="https://www.wikidata.org/wiki/Q1041807">Jane</placeName> and <placeName key="Bloor West Village" ref="https://sws.geonames.org/7870880">Bloor</placeName>…surprise[s] him</q>; <placeName key="Swansea" ref="https://www.wikidata.org/wiki/Q7653653">Swansea</placeName> is no longer <q>a dusty country road</q>; <placeName>Clendenan Hill</placeName> and <placeName key="Québec" ref="https://sws.geonames.org/6325494">Quebec</placeName> are not <q>the end of the line…to hike to the <placeName>Humber</placeName> for corn roasts</q>
                                         <note place="inline">
                                             <bibl>59</bibl>
                                         </note>. These observations lead Connington to conclude that <q>youngsters won’t have any open land for picnics around the city soon</q>
@@ -13486,7 +13644,7 @@
                                 <ref target="#genre_novel">Fifteen years separate the publication of <title level="m">Contend with Horses</title> from the earlier two novels, but Connington’s life leaps ahead a quarter of a century. The sense of shifting space in this text evokes what <persName key="Ricœur, Paul, 1913-2005" ref="http://viaf.org/viaf/108266369">Paul Ricoeur</persName> identifies as <q>the idea of different possible traversals following a multitude of itineraries,…a stratified structure assembled like a pile of sheets of paper, [getting] away from the idea of the past so assembled as a simple chronology</q>
                                     <note place="inline">
                                         <bibl>208</bibl>
-                                    </note>. <ref target="#religion">With a title borrowed from the answer to <persName key="Jeremiah" ref="http://www.wikidata.org/entity/Q158825" ana="webannotation:http://temp.lincsproject.ca/iJgQbYwzmYi">Jeremiah</persName>’s complaint <note place="inline">
+                                    </note>. <ref target="#religion">With a title borrowed from the answer to Jeremiah’s complaint <note place="inline">
                                             <bibl><title key="Jeremiah " ref="https://www.wikidata.org/wiki/Q131590" ana="webannotation:http://temp.lincsproject.ca/0IOP3M3gpJy"><title key="Bible. Jeremiah" ref="http://viaf.org/viaf/174984154">Jeremiah</title> 12.5</title></bibl>
                                         </note> about the wicked prospering, the narrative testifies to Connington’s stalwartness. The widowed father of an adult son and daughter, working half-time at his uncle’s Connington Glass Company, and devoted to his unfashionable parish, which is no longer officially affiliated with the United Church, he continues to face the postwar critique <q>about the failure of the Church to appeal to the intellectual</q>
                                         <note place="inline">
