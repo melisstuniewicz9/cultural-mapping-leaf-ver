@@ -12535,6 +12535,85 @@
 	}
 }]]>
         </rdf:Description>
+      
+        <rdf:Description rdf:datatype="http://www.w3.org/TR/json-ld/">
+          <![CDATA[{
+	"@context": {
+		"dcterms:created": {
+			"@type": "xsd:dateTime",
+			"@id": "dcterms:created"
+		},
+		"dcterms:issued": {
+			"@type": "xsd:dateTime",
+			"@id": "dcterms:issued"
+		},
+		"oa:motivatedBy": {
+			"@type": "oa:Motivation"
+		},
+		"@language": "en",
+		"rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+		"rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+		"as": "http://www.w3.org/ns/activitystreams#",
+		"cwrc": "http://sparql.cwrc.ca/ontologies/cwrc#",
+		"dc": "http://purl.org/dc/elements/1.1/",
+		"dcterms": "http://purl.org/dc/terms/",
+		"foaf": "http://xmlns.com/foaf/0.1/",
+		"geo": "http://www.geonames.org/ontology#",
+		"oa": "http://www.w3.org/ns/oa#",
+		"schema": "http://schema.org/",
+		"xsd": "http://www.w3.org/2001/XMLSchema#",
+		"fabio": "https://purl.org/spar/fabio#",
+		"bf": "http://www.openlinksw.com/schemas/bif#",
+		"cito": "https://sparontologies.github.io/cito/current/cito.html#",
+		"org": "http://www.w3.org/ns/org#"
+	},
+	"id": "https://raw.githubusercontent.com/melisstuniewicz9/cultural-mapping-leaf-ver/main/chapter_09_toronto_the_good_in_the_fiction_and_life_of_grace_irwin_.xml?person_annotation_20261218003418252",
+	"type": "oa:Annotation",
+	"dcterms:created": "2026-12-18T05:34:18.252Z",
+	"dcterms:modified": "2026-12-18T05:34:18.252Z",
+	"dcterms:creator": {
+		"@id": "https://github.com/melisstuniewicz9",
+		"@type": [
+			"cwrc:NaturalPerson",
+			"schema:Person"
+		],
+		"cwrc:hasName": "Melissa Tuniewicz"
+	},
+	"oa:motivatedBy": "oa:identifying",
+	"oa:hasTarget": {
+		"@id": "https://raw.githubusercontent.com/melisstuniewicz9/cultural-mapping-leaf-ver/main/chapter_09_toronto_the_good_in_the_fiction_and_life_of_grace_irwin_.xml?person_annotation_20261218003418252#Target",
+		"@type": "oa:SpecificResource",
+		"oa:hasSource": {
+			"@id": "https://raw.githubusercontent.com/melisstuniewicz9/cultural-mapping-leaf-ver/main/chapter_09_toronto_the_good_in_the_fiction_and_life_of_grace_irwin_.xml",
+			"@type": "dctypes:Text",
+			"dc:format": "text/xml"
+		},
+		"oa:renderedVia": {
+			"@id": "https://leaf-writer.leaf-vre.org",
+			"@type": "as:Application",
+			"rdfs:label": "LEAF-Writer",
+			"schema:softwareVersion": "4.3.2"
+		},
+		"oa:hasSelector": {
+			"@id": "https://raw.githubusercontent.com/melisstuniewicz9/cultural-mapping-leaf-ver/main/chapter_09_toronto_the_good_in_the_fiction_and_life_of_grace_irwin_.xml?person_annotation_20261218003418252#Selector",
+			"@type": "oa:XPathSelector",
+			"rdf:value": "TEI/text/body/div/p[15]/ref/ref/ref/ref/ref/persName[4]"
+		}
+	},
+	"oa:hasBody": {
+		"@type": "cwrc:NaturalPerson",
+		"@id": "https://www.wikidata.org/wiki/Q1629792",
+		"dc:format": "text/plain"
+	},
+	"as:generator": {
+		"@id": "https://leaf-writer.leaf-vre.org",
+		"@type": "as:Application",
+		"rdfs:label": "LEAF-Writer",
+		"schema:url": "https://leaf-writer.lincsproject.ca/",
+		"schema:softwareVersion": "4.3.2"
+	}
+}]]>
+        </rdf:Description>
       </rdf:RDF></xenoData><encodingDesc>
             <projectDesc>
                 <p/>
@@ -12946,7 +13025,7 @@
                                         </note>; as sports personalities, politicians, arts patrons, and board of trade chairs greet Beth, he realizes <q>how completely the social life of <placeName>Toronto</placeName> had left him behind</q>
                                         <note place="inline">
                                             <bibl>106</bibl>
-                                        </note>. References to his reading are more prominent in this novel; he pores over <persName>Charles Hartshorne</persName>’s process theology and finds relief in a crime novel by <persName>Michael Innes</persName> (the pseudonym of Oxford professor <persName>J.I.M. Stewart</persName>). His own book is drubbed in the popular press as <q>a thinly if skilfully camouflaged re-statement of nineteenth-century dogma,</q> though in Connington’s mind <q>his wit too had eluded or exasperated</q>
+                                        </note>. References to his reading are more prominent in this novel; he pores over <persName>Charles Hartshorne</persName>’s process theology and finds relief in a crime novel by <persName>Michael Innes</persName> (the pseudonym of Oxford professor <persName key="J.I.M. Stewart" ref="https://www.wikidata.org/wiki/Q1629792">J.I.M. Stewart</persName>). His own book is drubbed in the popular press as <q>a thinly if skilfully camouflaged re-statement of nineteenth-century dogma,</q> though in Connington’s mind <q>his wit too had eluded or exasperated</q>
                                         <note place="inline">
                                             <bibl>192</bibl>
                                         </note>.</ref> Despite vilification and criticism for stormy petrel, his sense of justice and loyalty to principles remains unshaken. When he confronts an attorney who has had a wealthy, childless, and elderly woman—her client for thirty-five years—transferred from her mansion on Park Road to the <placeName>Whitby Institution</placeName> and thus hastened her death, Connington’s tongue can be sharp and his reprimand searing, to the extent that the lawyer herself succumbs to a heart attack minutes after his departure. Significantly, as he meets this lawyer, Beryl Sexsmith, she calls to mind <q>Lewis’s most dreadful creation, Miss Hardcastle, the Fairy of <title level="m">That Hideous Strength</title>
