@@ -9929,6 +9929,85 @@
 	}
 }]]>
         </rdf:Description>
+      
+        <rdf:Description rdf:datatype="http://www.w3.org/TR/json-ld/">
+          <![CDATA[{
+	"@context": {
+		"dcterms:created": {
+			"@type": "xsd:dateTime",
+			"@id": "dcterms:created"
+		},
+		"dcterms:issued": {
+			"@type": "xsd:dateTime",
+			"@id": "dcterms:issued"
+		},
+		"oa:motivatedBy": {
+			"@type": "oa:Motivation"
+		},
+		"@language": "en",
+		"rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+		"rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+		"as": "http://www.w3.org/ns/activitystreams#",
+		"cwrc": "http://sparql.cwrc.ca/ontologies/cwrc#",
+		"dc": "http://purl.org/dc/elements/1.1/",
+		"dcterms": "http://purl.org/dc/terms/",
+		"foaf": "http://xmlns.com/foaf/0.1/",
+		"geo": "http://www.geonames.org/ontology#",
+		"oa": "http://www.w3.org/ns/oa#",
+		"schema": "http://schema.org/",
+		"xsd": "http://www.w3.org/2001/XMLSchema#",
+		"fabio": "https://purl.org/spar/fabio#",
+		"bf": "http://www.openlinksw.com/schemas/bif#",
+		"cito": "https://sparontologies.github.io/cito/current/cito.html#",
+		"org": "http://www.w3.org/ns/org#"
+	},
+	"id": "https://raw.githubusercontent.com/melisstuniewicz9/cultural-mapping-leaf-ver/main/chapter_09_toronto_the_good_in_the_fiction_and_life_of_grace_irwin_.xml?organization_annotation_20261217234725977",
+	"type": "oa:Annotation",
+	"dcterms:created": "2026-12-18T04:47:25.977Z",
+	"dcterms:modified": "2026-12-18T04:47:25.977Z",
+	"dcterms:creator": {
+		"@id": "https://github.com/melisstuniewicz9",
+		"@type": [
+			"cwrc:NaturalPerson",
+			"schema:Person"
+		],
+		"cwrc:hasName": "Melissa Tuniewicz"
+	},
+	"oa:motivatedBy": "oa:identifying",
+	"oa:hasTarget": {
+		"@id": "https://raw.githubusercontent.com/melisstuniewicz9/cultural-mapping-leaf-ver/main/chapter_09_toronto_the_good_in_the_fiction_and_life_of_grace_irwin_.xml?organization_annotation_20261217234725977#Target",
+		"@type": "oa:SpecificResource",
+		"oa:hasSource": {
+			"@id": "https://raw.githubusercontent.com/melisstuniewicz9/cultural-mapping-leaf-ver/main/chapter_09_toronto_the_good_in_the_fiction_and_life_of_grace_irwin_.xml",
+			"@type": "dctypes:Text",
+			"dc:format": "text/xml"
+		},
+		"oa:renderedVia": {
+			"@id": "https://leaf-writer.leaf-vre.org",
+			"@type": "as:Application",
+			"rdfs:label": "LEAF-Writer",
+			"schema:softwareVersion": "4.3.2"
+		},
+		"oa:hasSelector": {
+			"@id": "https://raw.githubusercontent.com/melisstuniewicz9/cultural-mapping-leaf-ver/main/chapter_09_toronto_the_good_in_the_fiction_and_life_of_grace_irwin_.xml?organization_annotation_20261217234725977#Selector",
+			"@type": "oa:XPathSelector",
+			"rdf:value": "TEI/text/body/div/p[19]/ref/ref/orgName"
+		}
+	},
+	"oa:hasBody": {
+		"@type": "org:Organization",
+		"@id": "http://viaf.org/viaf/125405553",
+		"dc:format": "text/plain"
+	},
+	"as:generator": {
+		"@id": "https://leaf-writer.leaf-vre.org",
+		"@type": "as:Application",
+		"rdfs:label": "LEAF-Writer",
+		"schema:url": "https://leaf-writer.lincsproject.ca/",
+		"schema:softwareVersion": "4.3.2"
+	}
+}]]>
+        </rdf:Description>
       </rdf:RDF></xenoData><encodingDesc>
             <projectDesc>
                 <p/>
@@ -10435,7 +10514,7 @@
                 </p>
                 <q type="block">
                     <ref target="#intertextuailty">
-                        <ref target="#religion">Another aspect of the phenomenon <persName>C.S. Lewis</persName> had discussed in <title level="m">The Inner Ring</title>! How every group, every profession, had its circle, those who had arrived, those who knew the ropes, those who talked, and in some cases invented, its special language or jargon. And on their own ground at least, they were the priests and priestesses who could admit or exclude the uninitiate. <note place="inline">
+                        <ref target="#religion">Another aspect of the phenomenon C.S. Lewis had discussed in <title level="m">The Inner Ring</title>! How every group, every profession, had its circle, those who had arrived, those who knew the ropes, those who talked, and in some cases invented, its special language or jargon. And on their own ground at least, they were the priests and priestesses who could admit or exclude the uninitiate. <note place="inline">
                                 <bibl>
                                     <title level="m">In Little Place</title> 155</bibl>
                             </note>
@@ -10445,7 +10524,7 @@
                 <p xml:id="p1358">
                     <ref target="#education">
                         <ref target="#theme_or_topic">
-                            Waring proves how well she knows the work of former Massey Commissioner <persName key="Neatby, Hilda, 1904-1975" ref="http://viaf.org/viaf/69761477">Hilda Neatby</persName> in her polemical indictment of education, <title level="m">So Little for the Mind</title>, which happened to be a best-selling imprint for <orgName>Clarke, Irwin</orgName>, the publishing firm Irwin’s brother co-founded. Taking up the cudgels for scholarly standards, she advocates education as a privilege, a lowered school-leaving age, competition, memory work, <q>the infinite power of words and their discovery</q>
+                            Waring proves how well she knows the work of former Massey Commissioner <persName key="Neatby, Hilda, 1904-1975" ref="http://viaf.org/viaf/69761477">Hilda Neatby</persName> in her polemical indictment of education, <title level="m">So Little for the Mind</title>, which happened to be a best-selling imprint for <orgName key="Clarke, Irwin &amp; Company" ref="http://viaf.org/viaf/125405553">Clarke, Irwin</orgName>, the publishing firm Irwin’s brother co-founded. Taking up the cudgels for scholarly standards, she advocates education as a privilege, a lowered school-leaving age, competition, memory work, <q>the infinite power of words and their discovery</q>
                                 <note place="inline">
                                     <bibl>
                                         <title level="m">In Little Place</title> 164</bibl>
